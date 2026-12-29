@@ -1,0 +1,398 @@
+# 022 | मैं कर सकता हूँ | I can
+> "सकता हूँ" या "सकती हूँ" के लिए can आता है। can सबके साथ एक जैसा रहता है और उसके बाद सीधा काम का शब्द आता है, to नहीं। | Sakta hoon becomes can. It is the same for everybody, and the doing word follows at once, without to.
+? can: am, is, are
+~ can>am ; can>can to ; can>cans
+मैं तैर सकता हूँ। | I can swim. | मैं नाच सकता हूँ। | I can dance.
+वह तेज़ दौड़ सकता है। | He can run fast. | वह तेज़ तैर सकता है। | He can swim fast.
+हम तुम्हारी मदद कर सकते हैं। | We can help you. | हम उनकी मदद कर सकते हैं। | We can help them.
+वह तीन भाषाएँ बोल सकती है। | She can speak three languages. | वह चार गाने गा सकती है। | She can sing four songs.
+तुम यहाँ बैठ सकते हो। | You can sit here. | तुम यहाँ खेल सकते हो। | You can play here.
+चिड़िया उड़ सकती है। | A bird can fly. | मछली तैर सकती है। | A fish can swim.
+मैं अपना नाम लिख सकता हूँ। | I can write my name. | मैं एक घर बना सकता हूँ। (चित्र) | I can draw a house.
+वे कल आ सकते हैं। | They can come tomorrow. | वे कल जा सकते हैं। | They can go tomorrow.
+मैं साइकिल चला सकता हूँ। | I can ride a bicycle. | मैं घोड़ा चला सकता हूँ। | I can ride a horse.
+तुम मेरी पेंसिल ले सकते हो। | You can take my pencil. | तुम मेरी छतरी ले सकते हो। | You can take my umbrella.
+वह चाय बना सकता है। | He can make tea. | वह रोटी बना सकता है। | He can make bread.
+हम पहाड़ देख सकते हैं। | We can see the mountains. | हम समुद्र देख सकते हैं। | We can see the sea.
+मैं यह बैग उठा सकता हूँ। | I can lift this bag. | मैं यह डिब्बा उठा सकता हूँ। | I can lift this box.
+बंदर पेड़ पर चढ़ सकता है। | A monkey can climb a tree. | बिल्ली दीवार पर चढ़ सकती है। | A cat can climb a wall.
+तुम यह कर सकते हो। | You can do it. | तुम जीत सकते हो। | You can win.
+मैं तुम्हें सुन सकता हूँ। | I can hear you. | मैं तुम्हें देख सकता हूँ। | I can see you.
+
+# 023 | मैं नहीं कर सकता | I cannot
+> "नहीं सकता" के लिए एक ही शब्द है: cannot। बोलते समय लोग इसे छोटा करके can't भी कहते हैं। | Nahin sakta is one word: cannot. When people talk they also say can't.
+? cannot: not, no, isn't
+~ cannot>not ; cannot>no can ; cannot>cannot to
+मैं उड़ नहीं सकता। | I cannot fly. | मैं गा नहीं सकता। | I cannot sing.
+वह चल नहीं सकता। | He cannot walk. | वह तैर नहीं सकता। | He cannot swim.
+मैं अपना जूता नहीं ढूँढ पा रहा। | I cannot find my shoe. | मैं अपनी चाबी नहीं ढूँढ पा रहा। | I cannot find my key.
+हम आज नहीं आ सकते। | We cannot come today. | हम आज नहीं खेल सकते। | We cannot play today.
+तुम यहाँ नहीं बैठ सकते। | You cannot sit here. | तुम यहाँ नहीं दौड़ सकते। | You cannot run here.
+वह दरवाज़ा नहीं खोल सकती। | She cannot open the door. | वह बोतल नहीं खोल सकती। | She cannot open the bottle.
+मैं यह मेज़ नहीं उठा सकता। | I cannot lift this table. | मैं यह पत्थर नहीं उठा सकता। | I cannot lift this stone.
+वे तुम्हें नहीं देख सकते। | They cannot see you. | वे तुम्हें नहीं सुन सकते। | They cannot hear you.
+मछली ज़मीन पर नहीं रह सकती। | A fish cannot live on land. | पौधा अँधेरे में नहीं रह सकता। | A plant cannot live in the dark.
+मैं तुम्हें नहीं बता सकता। | I cannot tell you. | मैं तुम्हारी मदद नहीं कर सकता। | I cannot help you.
+हम सड़क पर नहीं खेल सकते। | We cannot play on the road. | हम छत पर नहीं खेल सकते। | We cannot play on the roof.
+वह इंग्लिश नहीं पढ़ सकता। | He cannot read English. | वह इंग्लिश नहीं लिख सकता। | He cannot write English.
+पेंगुइन उड़ नहीं सकता। | A penguin cannot fly. | हाथी कूद नहीं सकता। | An elephant cannot jump.
+मैं सो नहीं सकता। | I cannot sleep. | मैं रुक नहीं सकता। | I cannot stop.
+तुम मुझे नहीं पकड़ सकते। | You cannot catch me. | तुम मुझे नहीं हरा सकते। | You cannot beat me.
+वह बोर्ड नहीं देख सकती। | She cannot see the board. | वह तस्वीर नहीं देख सकती। | She cannot see the picture.
+
+# 024 | मैं चाहता हूँ | I want
+> कोई चीज़ चाहिए तो want के बाद सीधे चीज़ का नाम। कोई काम करना चाहते हो तो want to और फिर काम। He और she के साथ wants। | For a thing say want and the thing. For something you wish to do say want to and the doing word. With he and she it is wants.
+? want/wants: am, is, wanting
+~ want to>want ; want>am want ; want>wanting ; want>want to ; wants>want ; wants>is want ; wants>wanting
+मुझे एक गेंद चाहिए। | I want a ball. | मुझे एक पतंग चाहिए। | I want a kite.
+मैं खेलना चाहता हूँ। | I want to play. | मैं सोना चाहता हूँ। | I want to sleep.
+उसे पानी चाहिए। (लड़का) | He wants water. | उसे दूध चाहिए। (लड़का) | He wants milk.
+वह एक गायिका बनना चाहती है। | She wants to be a singer. | वह डॉक्टर बनना चाहती है। | She wants to be a doctor.
+हम घर जाना चाहते हैं। | We want to go home. | हम पार्क जाना चाहते हैं। | We want to go to the park.
+वे क्रिकेट देखना चाहते हैं। | They want to watch cricket. | वे फ़िल्म देखना चाहते हैं। | They want to watch a film.
+मुझे और चावल चाहिए। | I want more rice. | मुझे और समय चाहिए। | I want more time.
+मैं इंग्लिश सीखना चाहता हूँ। | I want to learn English. | मैं तैरना सीखना चाहता हूँ। | I want to learn swimming.
+उसे एक नया बैग चाहिए। (लड़की) | She wants a new bag. | उसे एक नई साइकिल चाहिए। (लड़की) | She wants a new bicycle.
+हमें खिड़की वाली सीट चाहिए। | We want the window seat. | हमें पहली सीट चाहिए। | We want the first seat.
+मैं कुछ कहना चाहता हूँ। | I want to say something. | मैं कुछ पूछना चाहता हूँ। | I want to ask something.
+वह जीतना चाहता है। | He wants to win. | वह उड़ना चाहता है। | He wants to fly.
+वे एक घर ख़रीदना चाहते हैं। | They want to buy a house. | वे एक गाड़ी ख़रीदना चाहते हैं। | They want to buy a car.
+मुझे वह लाल वाला चाहिए। | I want the red one. | मुझे वह छोटा वाला चाहिए। | I want the small one.
+हम शेर देखना चाहते हैं। | We want to see the lion. | हम हाथी देखना चाहते हैं। | We want to see the elephant.
+वह अपनी मम्मी से मिलना चाहता है। | He wants to meet his mother. | वह अपने दोस्त से मिलना चाहता है। | He wants to meet his friend.
+
+# 025 | मुझे पसंद है | I like
+> "मुझे पसंद है" के लिए I like बोलते हैं। हिंदी का "है" देखकर is या am मत लगाना। He और she के साथ likes। | Mujhe pasand hai becomes I like. There is no is or am in it. With he and she it is likes.
+? like/likes: am, is, are
+~ like>am like ; like>likes ; like>liking ; likes>like ; likes>is like ; likes>liking
+मुझे आम पसंद हैं। | I like mangoes. | मुझे केले पसंद हैं। | I like bananas.
+उसे दूध पसंद है। (लड़का) | He likes milk. | उसे चॉकलेट पसंद है। (लड़का) | He likes chocolate.
+हमें बारिश पसंद है। | We like the rain. | हमें सर्दी का मौसम पसंद है। | We like the winter.
+उसे नाचना पसंद है। (लड़की) | She likes dancing. | उसे गाना पसंद है। (लड़की) | She likes singing.
+उन्हें पिज़्ज़ा पसंद है। | They like pizza. | उन्हें समोसे पसंद हैं। | They like samosas.
+मुझे मेरा स्कूल पसंद है। | I like my school. | मुझे मेरी टीचर पसंद हैं। | I like my teacher.
+उसे नीला रंग पसंद है। (लड़का) | He likes the colour blue. | उसे हरा रंग पसंद है। (लड़का) | He likes the colour green.
+मुझे तुम्हारे जूते पसंद हैं। | I like your shoes. | मुझे तुम्हारी आवाज़ पसंद है। | I like your voice.
+हमें साथ खेलना पसंद है। | We like playing together. | हमें साथ पढ़ना पसंद है। | We like reading together.
+उसे बिल्लियाँ पसंद हैं। (लड़की) | She likes cats. | उसे कुत्ते पसंद हैं। (लड़की) | She likes dogs.
+मुझे कहानियाँ बहुत पसंद हैं। | I like stories very much. | मुझे कार्टून बहुत पसंद हैं। | I like cartoons very much.
+उन्हें पहाड़ पसंद हैं। | They like the mountains. | उन्हें समुद्र पसंद है। | They like the sea.
+उसे तैरना पसंद है। (लड़का) | He likes swimming. | उसे दौड़ना पसंद है। (लड़का) | He likes running.
+मुझे ठंडा पानी पसंद है। | I like cold water. | मुझे गर्म दूध पसंद है। | I like hot milk.
+उसे फूल पसंद हैं। (लड़की) | She likes flowers. | उसे तारे पसंद हैं। (लड़की) | She likes stars.
+हमें यह खेल पसंद है। | We like this game. | हमें यह गाना पसंद है। | We like this song.
+
+# 026 | था, थी, थे | Was and were
+> बीती बात में "था" के लिए I, he, she और it के साथ was आता है। We, you और they के साथ were। | For something in the past tha becomes was with I, he, she and it. With we, you and they it is were.
+? was/were: is, am, be
+~ was>were ; was>is ; was>am ; were>was ; were>are ; were>is
+मैं घर पर था। | I was at home. | मैं स्कूल में था। | I was at school.
+वह बीमार था। | He was sick. | वह उदास था। | He was sad.
+हम पार्क में थे। | We were in the park. | हम ट्रेन में थे। | We were on the train.
+वह मेरी टीचर थी। | She was my teacher. | वह मेरी दोस्त थी। | She was my friend.
+वे बहुत खुश थे। | They were very happy. | वे बहुत थके हुए थे। | They were very tired.
+कल छुट्टी थी। | Yesterday was a holiday. | कल सोमवार था। | Yesterday was Monday.
+तुम देर से थे। | You were late. | तुम सही थे। | You were right.
+पानी ठंडा था। | The water was cold. | दूध गर्म था। | The milk was hot.
+हम अच्छे दोस्त थे। | We were good friends. | हम एक ही क्लास में थे। | We were in the same class.
+फ़िल्म मज़ेदार थी। | The film was funny. | किताब मज़ेदार थी। | The book was funny.
+मैं डरा हुआ था। | I was scared. | मैं भूखा था। | I was hungry.
+दरवाज़ा खुला था। | The door was open. | दुकान खुली थी। | The shop was open.
+वे मेरे जूते थे। | Those were my shoes. | वे मेरी किताबें थीं। | Those were my books.
+रात अँधेरी थी। | The night was dark. | दिन गर्म था। | The day was hot.
+मेरे दादा एक किसान थे। | My grandfather was a farmer. | मेरे दादा एक सैनिक थे। | My grandfather was a soldier.
+सवाल आसान थे। | The questions were easy. | सवाल मुश्किल थे। | The questions were hard.
+
+# 027 | मैंने किया (ed वाले शब्द) | What I did, words with ed
+> जो काम हो चुका, उसमें काम के शब्द के पीछे ed लगता है: play से played, wash से washed। साथ में am, was या did मत लगाना। | For something that is over, add ed to the doing word: play becomes played, wash becomes washed. Do not add am, was or did.
+? yesterday/last night/today: tomorrow, soon, always
+~ I>I am ; I>I did ; I>I was ; He>He is ; He>He did ; He>He was ; She>She is ; She>She did ; She>She was ; We>We are ; We>We did ; We>We were ; They>They are ; They>They did ; They>They were ; It>It is ; It>It did ; It>It was
+मैंने कल क्रिकेट खेला। | I played cricket yesterday. | मैंने कल हॉकी खेली। | I played hockey yesterday.
+उसने कल रात एक फ़िल्म देखी। (लड़का) | He watched a film last night. | उसने कल रात एक मैच देखा। (लड़का) | He watched a match last night.
+हमने कल कमरा साफ़ किया। | We cleaned the room yesterday. | हमने कल गाड़ी साफ़ की। | We cleaned the car yesterday.
+उसने कल खाना पकाया। (लड़की) | She cooked food yesterday. | उसने कल चावल पकाए। (लड़की) | She cooked rice yesterday.
+उन्होंने कल तुम्हारी मदद की। | They helped you yesterday. | उन्होंने कल हमारी मदद की। | They helped us yesterday.
+मैंने आज अपने कपड़े धोए। | I washed my clothes today. | मैंने आज अपने जूते धोए। | I washed my shoes today.
+कल बारिश हुई। | It rained yesterday. | कल रात बारिश हुई। | It rained last night.
+उसने कल मुझे फ़ोन किया। (लड़की) | She called me yesterday. | उसने कल तुम्हें फ़ोन किया। (लड़की) | She called you yesterday.
+हम कल स्कूल तक पैदल चले। | We walked to school yesterday. | हम कल नदी तक पैदल चले। | We walked to the river yesterday.
+उसने आज दरवाज़ा बंद किया। (लड़का) | He closed the door today. | उसने आज खिड़की बंद की। (लड़का) | He closed the window today.
+मैंने कल अपना होमवर्क पूरा किया। | I finished my homework yesterday. | मैंने कल अपना काम पूरा किया। | I finished my work yesterday.
+वे कल दो घंटे नाचे। | They danced for two hours yesterday. | वे कल दो घंटे खेले। | They played for two hours yesterday.
+उसने आज एक सवाल पूछा। (लड़की) | She asked a question today. | उसने आज मेरा नाम पूछा। (लड़की) | She asked my name today.
+हमने कल रात संगीत सुना। | We listened to music last night. | हमने कल रात एक कहानी सुनी। | We listened to a story last night.
+मैंने आज खिड़की खोली। | I opened the window today. | मैंने आज डिब्बा खोला। | I opened the box today.
+वह कल दीवार से कूदा। | He jumped from the wall yesterday. | वह कल पेड़ से कूदा। | He jumped from the tree yesterday.
+
+# 028 | गया, खाया, देखा | Went, ate, saw
+> कुछ शब्द बीते समय में पूरे बदल जाते हैं: go से went, eat से ate, see से saw। इनमें ed नहीं लगता, इन्हें याद करना पड़ता है। | Some words change completely in the past: go becomes went, eat becomes ate, see becomes saw. They take no ed. You learn them by heart.
+? I/He/She/We/They/It: Me, Him, Us
+~ went>goed ; went>was go ; went>go ; ate>eated ; ate>was eat ; ate>eat ; saw>seed ; saw>was see ; saw>see ; came>comed ; came>was come ; came>come ; drank>drinked ; drank>was drink ; drank>drink ; wrote>writed ; wrote>was write ; wrote>write ; gave>gived ; gave>was give ; gave>give ; bought>buyed ; bought>was buy ; bought>buy ; made>maked ; made>was make ; made>make ; took>taked ; took>was take ; took>take ; ran>runned ; ran>was run ; ran>run ; slept>sleeped ; slept>was sleep ; slept>sleep ; found>finded ; found>was find ; found>find ; told>telled ; told>was tell ; told>tell ; sang>singed ; sang>was sing ; sang>sing ; broke>breaked ; broke>was break ; broke>break
+मैं बाज़ार गया। | I went to the market. | मैं दिल्ली गया। | I went to Delhi.
+उसने एक सेब खाया। (लड़का) | He ate an apple. | उसने एक केला खाया। (लड़का) | He ate a banana.
+हमने एक मोर देखा। | We saw a peacock. | हमने एक साँप देखा। | We saw a snake.
+वह देर से आई। | She came late. | वह जल्दी आई। | She came early.
+मैंने ठंडा पानी पिया। | I drank cold water. | मैंने गर्म दूध पिया। | I drank hot milk.
+उसने एक चिट्ठी लिखी। (लड़की) | She wrote a letter. | उसने एक कहानी लिखी। (लड़की) | She wrote a story.
+उसने मुझे एक तोहफ़ा दिया। (लड़का) | He gave me a gift. | उसने मुझे एक फूल दिया। (लड़का) | He gave me a flower.
+हमने नए जूते ख़रीदे। | We bought new shoes. | हमने नए कपड़े ख़रीदे। | We bought new clothes.
+उन्होंने एक केक बनाया। | They made a cake. | उन्होंने एक पतंग बनाई। | They made a kite.
+मैंने एक तस्वीर खींची। | I took a picture. | मैंने तुम्हारी पेंसिल ली। | I took your pencil.
+वह घर भागा। | He ran home. | वह स्कूल भागा। | He ran to school.
+हम आठ घंटे सोए। | We slept for eight hours. | हम पूरी रात सोए। | We slept the whole night.
+उसे एक सिक्का मिला। (लड़की) | She found a coin. | उसे एक चाबी मिली। (लड़की) | She found a key.
+उसने हमें एक राज़ बताया। (लड़का) | He told us a secret. | उसने हमें एक कहानी सुनाई। (लड़का) | He told us a story.
+उन्होंने एक गाना गाया। | They sang a song. | उन्होंने राष्ट्रगान गाया। | They sang the national anthem.
+उसने एक कप तोड़ा। (लड़का) | He broke a cup. | उसने एक गिलास तोड़ा। (लड़का) | He broke a glass.
+
+# 029 | मैंने नहीं किया | I did not
+> बीती बात में "नहीं" के लिए did not आता है। उसके बाद काम का शब्द अपने सादे रूप में रहता है: did not go, न कि did not went। | For the past nahin becomes did not. After it the doing word stays plain: did not go, not did not went.
+? not: no, none, isn't
+~ did not>was not ; did not>do not ; did not>no
+मैंने खाना नहीं खाया। | I did not eat food. | मैंने मिठाई नहीं खाई। | I did not eat sweets.
+वह स्कूल नहीं गया। | He did not go to school. | वह घर नहीं गया। | He did not go home.
+हमने मैच नहीं देखा। | We did not watch the match. | हमने फ़िल्म नहीं देखी। | We did not watch the film.
+उसने मुझे नहीं बताया। (लड़की) | She did not tell me. | उसने हमें नहीं बताया। (लड़की) | She did not tell us.
+वे कल नहीं आए। | They did not come yesterday. | वे कल नहीं खेले। | They did not play yesterday.
+मैंने यह कप नहीं तोड़ा। | I did not break this cup. | मैंने यह खिलौना नहीं तोड़ा। | I did not break this toy.
+कल बारिश नहीं हुई। | It did not rain yesterday. | कल बर्फ़ नहीं गिरी। | It did not snow yesterday.
+उसने अपना नाम नहीं लिखा। (लड़का) | He did not write his name. | उसने जवाब नहीं लिखा। (लड़का) | He did not write the answer.
+तुमने दरवाज़ा बंद नहीं किया। | You did not close the door. | तुमने खिड़की बंद नहीं की। | You did not close the window.
+हम रात को नहीं सोए। | We did not sleep at night. | हम रात को बाहर नहीं गए। | We did not go out at night.
+उसने दूध नहीं पिया। (लड़की) | She did not drink milk. | उसने पानी नहीं पिया। (लड़की) | She did not drink water.
+मैंने तुम्हें नहीं देखा। | I did not see you. | मैंने तुम्हें नहीं सुना। | I did not hear you.
+उन्होंने टिकट नहीं ख़रीदे। | They did not buy tickets. | उन्होंने फल नहीं ख़रीदे। | They did not buy fruit.
+बस नहीं रुकी। | The bus did not stop. | ट्रेन नहीं आई। | The train did not come.
+उसने सॉरी नहीं कहा। (लड़का) | He did not say sorry. | उसने कुछ नहीं पूछा। (लड़का) | He did not ask anything.
+मुझे अपना बैग नहीं मिला। | I did not find my bag. | मुझे अपना पेन नहीं मिला। | I did not find my pen.
+
+# 030 | क्या तुमने किया? | Did you do it?
+> बीती बात पूछनी हो तो सवाल did से शुरू करो और काम का शब्द सादा रखो: Did you eat? न कि Did you ate? | To ask about the past begin with did and keep the doing word plain: Did you eat? Not Did you ate?
+? Did: Are, Was, Has
+~ Did>Do ; Did>Was ; Did>Are
+क्या तुमने नाश्ता किया? | Did you eat breakfast? | क्या तुमने दोपहर का खाना खाया? | Did you eat lunch?
+क्या वह स्कूल गया? | Did he go to school? | क्या वह घर गया? | Did he go home?
+क्या तुमने मुझे बुलाया? | Did you call me? | क्या तुमने मुझे देखा? | Did you see me?
+क्या उसने होमवर्क किया? (लड़की) | Did she do her homework? | क्या उसने अपना काम किया? (लड़की) | Did she do her work?
+क्या वे मैच जीते? | Did they win the match? | क्या वे मैच हारे? | Did they lose the match?
+क्या कल बारिश हुई? | Did it rain yesterday? | क्या कल बर्फ़ गिरी? | Did it snow yesterday?
+क्या तुमने हाथ धोए? | Did you wash your hands? | क्या तुमने कपड़े धोए? | Did you wash your clothes?
+क्या उसने तुम्हें सच बताया? (लड़का) | Did he tell you the truth? | क्या उसने तुम्हें अपना नाम बताया? (लड़का) | Did he tell you his name?
+क्या तुमने यह चित्र बनाया? | Did you draw this picture? | क्या तुमने यह घर बनाया? (चित्र) | Did you draw this house?
+क्या मैंने कुछ ग़लत कहा? | Did I say something wrong? | क्या मैंने कुछ मज़ेदार कहा? | Did I say something funny?
+क्या तुम अच्छे से सोए? | Did you sleep well? | क्या तुम अच्छा खेले? | Did you play well?
+क्या घंटी बजी? | Did the bell ring? | क्या फ़ोन बजा? | Did the phone ring?
+क्या उसने केक बनाया? (लड़की) | Did she make the cake? | क्या उसने चाय बनाई? (लड़की) | Did she make the tea?
+क्या तुम्हें अपनी चाबी मिली? | Did you find your key? | क्या तुम्हें अपना जूता मिला? | Did you find your shoe?
+क्या उन्हें खाना पसंद आया? | Did they like the food? | क्या उन्हें फ़िल्म पसंद आई? | Did they like the film?
+क्या तुमने दवाई ली? | Did you take your medicine? | क्या तुमने अपनी छतरी ली? | Did you take your umbrella?
+
+# 031 | मैं करूँगा | I will
+> आगे होने वाली बात में "गा" या "गी" के लिए will आता है। will सबके साथ एक जैसा है और इसके बाद काम का सादा शब्द आता है। | For the future, ga, gi and ge become will. It is the same for everybody, and the plain doing word follows.
+? will: am, is, was
+~ will>am ; will>will to ; will>was
+मैं कल आऊँगा। | I will come tomorrow. | मैं कल खेलूँगा। | I will play tomorrow.
+वह तुम्हारी मदद करेगा। | He will help you. | वह हमारी मदद करेगा। | He will help us.
+हम दिल्ली जाएँगे। | We will go to Delhi. | हम नानी के घर जाएँगे। | We will go to our grandmother's house.
+वह तुम्हें फ़ोन करेगी। | She will call you. | वह तुम्हें पत्र लिखेगी। | She will write to you.
+वे मैच जीतेंगे। | They will win the match. | वे मैच देखेंगे। | They will watch the match.
+आज बारिश होगी। | It will rain today. | आज ठंड होगी। | It will be cold today.
+मैं अपना होमवर्क करूँगा। | I will do my homework. | मैं अपना कमरा साफ़ करूँगा। | I will clean my room.
+तुम ठीक हो जाओगे। | You will be fine. | तुम देर से पहुँचोगे। | You will be late.
+हम एक नया घर ख़रीदेंगे। | We will buy a new house. | हम एक नई गाड़ी ख़रीदेंगे। | We will buy a new car.
+मैं एक डॉक्टर बनूँगा। | I will be a doctor. | मैं एक पायलट बनूँगा। | I will be a pilot.
+ट्रेन पाँच बजे आएगी। | The train will come at five. | बस दो बजे आएगी। | The bus will come at two.
+वह एक गाना गाएगी। | She will sing a song. | वह एक कहानी सुनाएगी। | She will tell a story.
+मैं दरवाज़ा खोलूँगा। | I will open the door. | मैं खिड़की खोलूँगा। | I will open the window.
+वे कल क्रिकेट खेलेंगे। | They will play cricket tomorrow. | वे कल पतंग उड़ाएँगे। | They will fly kites tomorrow.
+टीचर तुमसे पूछेंगी। | The teacher will ask you. | टीचर तुम्हें बताएँगी। | The teacher will tell you.
+हम हमेशा दोस्त रहेंगे। | We will always be friends. | हम हमेशा सच बोलेंगे। | We will always tell the truth.
+
+# 032 | मैं नहीं करूँगा | I will not
+> आगे की बात में "नहीं" के लिए will not आता है। बोलते समय लोग इसे छोटा करके won't कहते हैं। | For the future nahin becomes will not. When people talk they make it short: won't.
+? not: no, none, don't
+~ will not>am not ; will not>will no ; will not>not will
+मैं झूठ नहीं बोलूँगा। | I will not tell a lie. | मैं यह राज़ नहीं बताऊँगा। | I will not tell this secret.
+वह आज नहीं आएगा। | He will not come today. | वह आज नहीं खेलेगा। | He will not play today.
+हम देर नहीं करेंगे। | We will not be late. | हम डरेंगे नहीं। | We will not be scared.
+वह तुम्हें नहीं भूलेगी। | She will not forget you. | वह हमें नहीं भूलेगी। | She will not forget us.
+आज बारिश नहीं होगी। | It will not rain today. | आज बर्फ़ नहीं गिरेगी। | It will not snow today.
+मैं हार नहीं मानूँगा। | I will not give up. | मैं रोऊँगा नहीं। | I will not cry.
+वे यहाँ नहीं रुकेंगे। | They will not stop here. | वे यहाँ नहीं बैठेंगे। | They will not sit here.
+कुत्ता नहीं काटेगा। | The dog will not bite. | कुत्ता नहीं भौंकेगा। | The dog will not bark.
+मैं फिर से ऐसा नहीं करूँगा। | I will not do it again. | मैं फिर से नहीं पूछूँगा। | I will not ask again.
+यह पुल नहीं टूटेगा। | This bridge will not break. | यह रस्सी नहीं टूटेगी। | This rope will not break.
+हम कचरा नहीं फेंकेंगे। | We will not throw garbage. | हम पत्थर नहीं फेंकेंगे। | We will not throw stones.
+तुम नहीं गिरोगे। | You will not fall. | तुम नहीं हारोगे। | You will not lose.
+दुकान कल नहीं खुलेगी। | The shop will not open tomorrow. | स्कूल कल नहीं खुलेगा। | The school will not open tomorrow.
+वह तुम्हारी किताब नहीं लेगा। | He will not take your book. | वह तुम्हारी सीट नहीं लेगा। | He will not take your seat.
+मैं आज टीवी नहीं देखूँगा। | I will not watch television today. | मैं आज कार्टून नहीं देखूँगा। | I will not watch cartoons today.
+वे हमारा इंतज़ार नहीं करेंगे। | They will not wait for us. | वे तुम्हारा इंतज़ार नहीं करेंगे। | They will not wait for you.
+
+# 033 | क्या और कौन | What and who
+> चीज़ के बारे में पूछना हो तो what, आदमी के बारे में पूछना हो तो who। हिंदी में यह बीच में आता है, इंग्लिश में सबसे पहले। | Ask what for things and who for people. In Hindi the word stands in the middle, in English it comes first.
+? What/Who: Where, When, How
+~ What>Who ; What>Where ; What>When ; Who>What ; Who>Where ; Who>When
+तुम्हारा नाम क्या है? | What is your name? | उसका नाम क्या है? (लड़का) | What is his name?
+वह कौन है? (लड़का) | Who is he? | वह कौन है? (लड़की) | Who is she?
+यह क्या है? | What is this? | वह क्या है? (दूर की चीज़) | What is that?
+तुम्हारी टीचर कौन हैं? | Who is your teacher? | तुम्हारा सबसे अच्छा दोस्त कौन है? | Who is your best friend?
+तुम क्या कर रहे हो? | What are you doing? | वे क्या कर रहे हैं? | What are they doing?
+दरवाज़े पर कौन है? | Who is at the door? | छत पर कौन है? | Who is on the roof?
+तुम्हें क्या चाहिए? | What do you want? | तुम्हें क्या पसंद है? | What do you like?
+वे कौन हैं? | Who are they? | तुम कौन हो? | Who are you?
+तुम्हारे बैग में क्या है? | What is in your bag? | डिब्बे में क्या है? | What is in the box?
+यह किसने किया? | Who did this? | यह किसने लिखा? | Who wrote this?
+तुमने क्या खाया? | What did you eat? | तुमने क्या देखा? | What did you see?
+यह कप किसने तोड़ा? | Who broke this cup? | यह खिलौना किसने तोड़ा? | Who broke this toy?
+तुम्हारा पसंदीदा रंग क्या है? | What is your favourite colour? | तुम्हारा पसंदीदा खेल क्या है? | What is your favourite game?
+मेरी मदद कौन करेगा? | Who will help me? | मेरे साथ कौन आएगा? | Who will come with me?
+क्या हुआ? | What happened? | आगे क्या हुआ? | What happened next?
+पहला जवाब किसे पता है? | Who knows the first answer? | सही जवाब किसे पता है? | Who knows the right answer?
+
+# 034 | कहाँ और कब | Where and when
+> जगह पूछनी हो तो where, समय पूछना हो तो when। दोनों वाक्य में सबसे पहले आते हैं। | Ask where for a place and when for a time. Both come first in the sentence.
+? Where/When: What, Who, Why
+~ Where>What ; Where>Who ; Where>When ; When>What ; When>Where ; When>Who
+तुम कहाँ रहते हो? | Where do you live? | वे कहाँ रहते हैं? | Where do they live?
+तुम कब आओगे? | When will you come? | तुम कब जाओगे? | When will you go?
+मेरा बैग कहाँ है? | Where is my bag? | मेरी टोपी कहाँ है? | Where is my cap?
+तुम्हारा जन्मदिन कब है? | When is your birthday? | तुम्हारी परीक्षा कब है? | When is your exam?
+तुम कहाँ जा रहे हो? | Where are you going? | वे कहाँ जा रहे हैं? | Where are they going?
+स्कूल कब शुरू होता है? | When does school start? | मैच कब शुरू होता है? | When does the match start?
+तुम्हारे जूते कहाँ हैं? | Where are your shoes? | तुम्हारी किताबें कहाँ हैं? | Where are your books?
+वह घर कब आई? | When did she come home? | वह घर कब गई? | When did she go home?
+तुम कहाँ थे? | Where were you? | वे कहाँ थे? | Where were they?
+हम कब खेलेंगे? | When will we play? | हम कब खाएँगे? | When will we eat?
+बस कहाँ रुकती है? | Where does the bus stop? | ट्रेन कहाँ रुकती है? | Where does the train stop?
+तुम कब उठते हो? | When do you get up? | तुम कब सोते हो? | When do you sleep?
+तुमने यह कहाँ ख़रीदा? | Where did you buy this? | तुमने यह कहाँ देखा? | Where did you see this?
+अगली ट्रेन कब है? | When is the next train? | अगली छुट्टी कब है? | When is the next holiday?
+पानी की बोतल कहाँ है? | Where is the water bottle? | रसोई कहाँ है? | Where is the kitchen?
+दुकान कब खुलती है? | When does the shop open? | दुकान कब बंद होती है? | When does the shop close?
+
+# 035 | क्योंकि | Because
+> कारण बताना हो तो because आता है। पहले बात कहो, फिर because, फिर कारण। | To give a reason we use because. First say the thing, then because, then the reason.
+? because: but, or, so
+~ because>but ; because>so ; because>why
+मैं खुश हूँ क्योंकि आज छुट्टी है। | I am happy because it is a holiday. | मैं खुश हूँ क्योंकि मेरा जन्मदिन है। | I am happy because it is my birthday.
+वह रो रहा है क्योंकि वह गिर गया। | He is crying because he fell. | वह हँस रहा है क्योंकि वह जीत गया। | He is laughing because he won.
+हम देर से हैं क्योंकि बस नहीं आई। | We are late because the bus did not come. | हम थके हैं क्योंकि हम बहुत चले। | We are tired because we walked a lot.
+मैं पानी पी रहा हूँ क्योंकि मैं प्यासा हूँ। | I am drinking water because I am thirsty. | मैं खा रहा हूँ क्योंकि मैं भूखा हूँ। | I am eating because I am hungry.
+वह घर पर है क्योंकि वह बीमार है। (लड़की) | She is at home because she is sick. | वह चुप है क्योंकि वह उदास है। (लड़की) | She is quiet because she is sad.
+मुझे गर्मी पसंद है क्योंकि मुझे आम पसंद हैं। | I like summer because I like mangoes. | मुझे सर्दी पसंद है क्योंकि मुझे गर्म दूध पसंद है। | I like winter because I like hot milk.
+छतरी लो क्योंकि बारिश हो रही है। | Take an umbrella because it is raining. | कोट पहनो क्योंकि ठंड है। | Wear a coat because it is cold.
+वह डॉक्टर बनना चाहता है क्योंकि वह लोगों की मदद करना चाहता है। | He wants to be a doctor because he wants to help people. | वह तेज़ दौड़ता है क्योंकि वह रोज़ दौड़ता है। | He runs fast because he runs every day.
+धीरे बोलो क्योंकि बच्चा सो रहा है। | Speak softly because the baby is sleeping. | धीरे चलो क्योंकि फ़र्श गीला है। | Walk slowly because the floor is wet.
+हम हाथ धोते हैं क्योंकि कीटाणु हमें बीमार करते हैं। | We wash our hands because germs make us sick. | हम पेड़ लगाते हैं क्योंकि वे हमें हवा देते हैं। | We plant trees because they give us air.
+मैं नहीं खेल सकता क्योंकि मेरे पैर में दर्द है। | I cannot play because my leg hurts. | मैं नहीं लिख सकता क्योंकि मेरे हाथ में दर्द है। | I cannot write because my hand hurts.
+वे जीते क्योंकि उन्होंने मेहनत की। | They won because they worked hard. | वे हारे क्योंकि वे थके हुए थे। | They lost because they were tired.
+वह मेरी दोस्त है क्योंकि वह दयालु है। | She is my friend because she is kind. | वह मेरी दोस्त है क्योंकि वह सच बोलती है। | She is my friend because she tells the truth.
+मैं जल्दी उठा क्योंकि आज मैच है। | I got up early because there is a match today. | मैं जल्दी सोया क्योंकि कल स्कूल है। | I slept early because there is school tomorrow.
+बत्ती जलाओ क्योंकि अँधेरा है। | Turn on the light because it is dark. | पंखा चलाओ क्योंकि गर्मी है। | Turn on the fan because it is hot.
+टीचर खुश हैं क्योंकि हमने सही जवाब दिया। | The teacher is happy because we gave the right answer. | मम्मी खुश हैं क्योंकि मैंने कमरा साफ़ किया। | Mother is happy because I cleaned the room.
+
+# 036 | मत करो | Do not do it
+> किसी को रोकना हो तो वाक्य do not से शुरू करो और फिर काम का सादा शब्द। You लगाने की ज़रूरत नहीं। | To stop somebody begin with do not, and then the plain doing word. You is not needed.
+? not: no, none, isn't
+~ Do not>No ; Do not>Not ; Do not>Does not
+मत दौड़ो। | Do not run. | मत रोओ। | Do not cry.
+गंदा पानी मत पियो। | Do not drink dirty water. | बाहर का पानी मत पियो। | Do not drink water from outside.
+दीवार पर मत लिखो। | Do not write on the wall. | मेज़ पर मत लिखो। | Do not write on the table.
+आग को मत छुओ। | Do not touch the fire. | तार को मत छुओ। | Do not touch the wire.
+फूल मत तोड़ो। | Do not pick the flowers. | पत्ते मत तोड़ो। | Do not pick the leaves.
+सड़क पर मत खेलो। | Do not play on the road. | छत पर मत खेलो। | Do not play on the roof.
+देर मत करो। | Do not be late. | डरो मत। | Do not be afraid.
+चिल्लाओ मत। | Do not shout. | हँसो मत। | Do not laugh.
+कचरा यहाँ मत फेंको। | Do not throw garbage here. | पत्थर यहाँ मत फेंको। | Do not throw stones here.
+दरवाज़ा मत खोलो। | Do not open the door. | मेरा बैग मत खोलो। | Do not open my bag.
+अपनी छतरी मत भूलो। | Do not forget your umbrella. | अपना टिफ़िन मत भूलो। | Do not forget your lunch box.
+पानी बर्बाद मत करो। | Do not waste water. | खाना बर्बाद मत करो। | Do not waste food.
+उसका मज़ाक़ मत उड़ाओ। (लड़का) | Do not make fun of him. | उसे मत जगाओ। (लड़का) | Do not wake him up.
+यहाँ मत बैठो। | Do not sit here. | यहाँ मत रुको। | Do not stop here.
+अँधेरे में मत पढ़ो। | Do not read in the dark. | अँधेरे में अकेले मत जाओ। | Do not go alone in the dark.
+कुत्ते को मत मारो। | Do not hit the dog. | बिल्ली को मत डराओ। | Do not scare the cat.
+
+# 037 | चलो, साथ करते हैं | Let us do it
+> सबको साथ बुलाना हो तो "चलो" के लिए let us आता है, फिर काम का सादा शब्द। दोस्त इसे छोटा करके let's बोलते हैं। | To call everybody along, chalo becomes let us, and then the plain doing word. Friends make it short: let's.
+? us: we, our, they
+~ us>we ; us>our ; Let us>Lets to
+चलो खेलते हैं। | Let us play. | चलो नाचते हैं। | Let us dance.
+चलो घर चलते हैं। | Let us go home. | चलो पार्क चलते हैं। | Let us go to the park.
+चलो साथ में गाते हैं। | Let us sing together. | चलो साथ में पढ़ते हैं। | Let us read together.
+चलो एक केक बनाते हैं। | Let us make a cake. | चलो एक पतंग बनाते हैं। | Let us make a kite.
+चलो टीचर से पूछते हैं। | Let us ask the teacher. | चलो पापा से पूछते हैं। | Let us ask father.
+चलो यहाँ बैठते हैं। | Let us sit here. | चलो यहाँ रुकते हैं। | Let us stop here.
+चलो फिर से कोशिश करते हैं। | Let us try again. | चलो फिर से शुरू करते हैं। | Let us start again.
+चलो कमरा साफ़ करते हैं। | Let us clean the room. | चलो बोर्ड साफ़ करते हैं। | Let us clean the board.
+चलो बस से चलते हैं। | Let us go by bus. | चलो ट्रेन से चलते हैं। | Let us go by train.
+चलो उसकी मदद करते हैं। (लड़का) | Let us help him. | चलो उसे बुलाते हैं। (लड़का) | Let us call him.
+चलो एक खेल खेलते हैं। | Let us play a game. | चलो शतरंज खेलते हैं। | Let us play chess.
+चलो एक पेड़ लगाते हैं। | Let us plant a tree. | चलो फूल लगाते हैं। | Let us plant flowers.
+चलो आम बाँटते हैं। | Let us share the mango. | चलो मिठाई बाँटते हैं। | Let us share the sweets.
+चलो तारे गिनते हैं। | Let us count the stars. | चलो सिक्के गिनते हैं। | Let us count the coins.
+चलो एक तस्वीर लेते हैं। | Let us take a picture. | चलो एक टैक्सी लेते हैं। | Let us take a taxi.
+चलो बारिश रुकने का इंतज़ार करते हैं। | Let us wait for the rain to stop. | चलो बस के आने का इंतज़ार करते हैं। | Let us wait for the bus to come.
+
+# 038 | करना चाहिए | Should
+> "करना चाहिए" यानी अच्छी सलाह, इसके लिए should आता है। "मुझे चाहिए" के लिए want होता है, दोनों को मिलाना मत। | Karna chahiye is good advice, and we say should. Mujhe chahiye is want. Do not mix them up.
+? should: is, am, are
+~ should>should to ; should>am ; should>is
+तुम्हें पानी पीना चाहिए। | You should drink water. | तुम्हें दूध पीना चाहिए। | You should drink milk.
+हमें सच बोलना चाहिए। | We should tell the truth. | हमें टीचर की बात सुननी चाहिए। | We should listen to the teacher.
+उसे डॉक्टर के पास जाना चाहिए। (लड़का) | He should see a doctor. | उसे घर जाना चाहिए। (लड़का) | He should go home.
+तुम्हें जल्दी सोना चाहिए। | You should sleep early. | तुम्हें जल्दी उठना चाहिए। | You should get up early.
+मुझे अपनी मम्मी की मदद करनी चाहिए। | I should help my mother. | मुझे अपने भाई की मदद करनी चाहिए। | I should help my brother.
+हमें पेड़ लगाने चाहिए। | We should plant trees. | हमें पानी बचाना चाहिए। | We should save water.
+तुम्हें हेलमेट पहनना चाहिए। | You should wear a helmet. | तुम्हें कोट पहनना चाहिए। | You should wear a coat.
+उसे सॉरी कहना चाहिए। (लड़की) | She should say sorry. | उसे धन्यवाद कहना चाहिए। (लड़की) | She should say thank you.
+उन्हें रोज़ अभ्यास करना चाहिए। | They should practise every day. | उन्हें रोज़ पढ़ना चाहिए। | They should read every day.
+तुम्हें हाथ धोने चाहिए। | You should wash your hands. | तुम्हें दाँत साफ़ करने चाहिए। | You should brush your teeth.
+हमें लाल बत्ती पर रुकना चाहिए। | We should stop at the red light. | हमें यहाँ से सड़क पार करनी चाहिए। | We should cross the road here.
+मुझे अब जाना चाहिए। | I should go now. | मुझे अब पढ़ना चाहिए। | I should study now.
+तुम्हें सब्ज़ियाँ खानी चाहिए। | You should eat vegetables. | तुम्हें फल खाने चाहिए। | You should eat fruit.
+उसे आराम करना चाहिए। (लड़का) | He should rest. | उसे धीरे बोलना चाहिए। (लड़का) | He should speak softly.
+हमें बड़ों का आदर करना चाहिए। | We should respect our elders. | हमें जानवरों से प्यार करना चाहिए। | We should love animals.
+तुम्हें फिर से कोशिश करनी चाहिए। | You should try again. | तुम्हें फिर से पूछना चाहिए। | You should ask again.
+
+# 039 | उससे बड़ा, सबसे बड़ा | Bigger and the biggest
+> दो की तुलना में शब्द के पीछे er लगता है और फिर than: bigger than। सबमें सबसे आगे हो तो पहले the और पीछे est: the biggest। | To compare two things add er and say than: bigger than. For the first of all say the and add est: the biggest.
+? than/the: then, to, a
+~ than>from ; than>then ; than>to ; the>a ; the>most ; the>
+हाथी घोड़े से बड़ा होता है। | An elephant is bigger than a horse. | गाय कुत्ते से बड़ी होती है। | A cow is bigger than a dog.
+मैं तुमसे लंबा हूँ। | I am taller than you. | मैं तुमसे छोटा हूँ। (लंबाई में) | I am shorter than you.
+वह हमारी क्लास में सबसे लंबा है। | He is the tallest boy in our class. | वह हमारी क्लास में सबसे तेज़ है। (लड़का) | He is the fastest boy in our class.
+चीता शेर से तेज़ होता है। | A cheetah is faster than a lion. | घोड़ा गाय से तेज़ होता है। | A horse is faster than a cow.
+मेरा बैग तुम्हारे बैग से भारी है। | My bag is heavier than your bag. | मेरा बैग तुम्हारे बैग से हल्का है। | My bag is lighter than your bag.
+यह दुनिया का सबसे ऊँचा पहाड़ है। | This is the highest mountain in the world. | यह दुनिया का सबसे लंबा पुल है। | This is the longest bridge in the world.
+आज कल से ज़्यादा ठंड है। | Today is colder than yesterday. | आज कल से ज़्यादा गर्मी है। | Today is hotter than yesterday.
+वह मुझसे बड़ी है। (उम्र में) | She is older than me. | वह मुझसे छोटी है। (उम्र में) | She is younger than me.
+यह गली का सबसे पुराना घर है। | This is the oldest house in the street. | यह गली का सबसे नया घर है। | This is the newest house in the street.
+चाँद पृथ्वी से छोटा है। | The moon is smaller than the Earth. | पृथ्वी सूरज से छोटी है। | The Earth is smaller than the sun.
+यह सवाल उस सवाल से आसान है। | This question is easier than that one. | यह सवाल उस सवाल से मुश्किल है। | This question is harder than that one.
+दिसंबर साल का सबसे ठंडा महीना है। | December is the coldest month of the year. | मई साल का सबसे गर्म महीना है। | May is the hottest month of the year.
+ट्रेन बस से लंबी होती है। | A train is longer than a bus. | नदी नाले से चौड़ी होती है। | A river is wider than a stream.
+यह मेरी ज़िंदगी का सबसे खुश दिन है। | This is the happiest day of my life. | यह मेरी ज़िंदगी का सबसे लंबा दिन है। | This is the longest day of my life.
+मेरे पापा मुझसे ताकतवर हैं। | My father is stronger than me. | मेरा भाई मुझसे ताकतवर है। | My brother is stronger than me.
+वह मेरा सबसे छोटा भाई है। | He is the youngest of my brothers. | वह मेरा सबसे बड़ा भाई है। | He is the oldest of my brothers.
+
+# 040 | और, लेकिन, या | And, but, or
+> दो बातों को जोड़ने के लिए "और" यानी and, उलटी बात के लिए "लेकिन" यानी but, और दो में से एक चुनने के लिए "या" यानी or। | And joins two things, but brings the opposite, and or lets you choose one of two.
+? and/but/or: if, to, of
+~ and>but ; and>or ; and>of ; but>or ; but>of ; but>to ; or>but ; or>of ; or>to
+मेरे पास एक पेन और एक पेंसिल है। | I have a pen and a pencil. | मेरे पास एक भाई और एक बहन है। | I have a brother and a sister.
+वह छोटा है लेकिन बहादुर है। | He is small but brave. | वह दुबला है लेकिन ताकतवर है। | He is thin but strong.
+तुम्हें चाय चाहिए या दूध? | Do you want tea or milk? | तुम्हें सेब चाहिए या आम? | Do you want an apple or a mango?
+राम और श्याम दोस्त हैं। | Ram and Shyam are friends. | माँ और पापा घर पर हैं। | Mother and father are at home.
+मुझे तैरना पसंद है लेकिन मैं डरता हूँ। | I like swimming but I am scared. | मुझे चाय पसंद है लेकिन यह गर्म है। | I like tea but it is hot.
+यह लड़का है या लड़की? | Is it a boy or a girl? | यह बिल्ली है या कुत्ता? | Is it a cat or a dog?
+उसने गाया और हम नाचे। (लड़की) | She sang and we danced. | उसने पूछा और मैंने जवाब दिया। (लड़की) | She asked and I answered.
+सूरज निकला है लेकिन ठंड है। | It is sunny but cold. | घर पुराना है लेकिन साफ़ है। | The house is old but clean.
+हम आज खेलें या कल? | Do we play today or tomorrow? | हम आज जाएँ या कल? | Do we go today or tomorrow?
+मुँह और हाथ धो लो। | Wash your face and hands. | किताब और कॉपी लाओ। | Bring your book and notebook.
+मैंने कोशिश की लेकिन मैं हार गया। | I tried but I lost. | मैं गिरा लेकिन मैं रोया नहीं। | I fell but I did not cry.
+जवाब सही है या ग़लत? | Is the answer right or wrong? | दरवाज़ा खुला है या बंद? | Is the door open or closed?
+वह होशियार और दयालु है। (लड़की) | She is clever and kind. | वह लंबी और तेज़ है। | She is tall and fast.
+आम मीठा है लेकिन नींबू खट्टा है। | A mango is sweet but a lemon is sour. | दिन गर्म है लेकिन रात ठंडी है। | The day is hot but the night is cold.
+बस से चलें या पैदल? | Do we go by bus or on foot? | बस से चलें या ट्रेन से? | Do we go by bus or by train?
+मुझे क्रिकेट और हॉकी पसंद हैं। | I like cricket and hockey. | मुझे लाल और नीला पसंद हैं। | I like red and blue.

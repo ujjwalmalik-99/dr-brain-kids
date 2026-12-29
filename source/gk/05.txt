@@ -1,0 +1,175 @@
+# 023 | हम पौधे का कौन सा हिस्सा खाते हैं | Which part of the plant we eat
+> {k} पौधे का यह हिस्सा है: {a}। | When we eat {k}, we eat the {a} of the plant.
+? {k} पौधे का कौन सा हिस्सा है? | Which part of the plant is {k}?
+? इनमें से क्या पौधे का यह हिस्सा है: {a}? | Which of these is the {a} of a plant?
+? यह पौधे का कौन सा हिस्सा है? | Which part of the plant is it?
+गाजर | carrot | जड़ | root | यह नारंगी होती है और इससे हलवा बनता है। | It is orange, and halwa is made from it. | यह ज़मीन के नीचे सीधी उतरती है और पौधे के लिए खाना जमा करती है। | It grows straight down and stores food for the plant.
+मूली | radish | जड़ | root | यह सफ़ेद और तीखी होती है और इसके पराठे बनते हैं। | It is white and sharp, and we fill parathas with it. | पकड़कर खींचो तो पूरी ज़मीन से बाहर आ जाती है। | Pull it, and the whole thing comes out of the soil.
+चुकंदर | beetroot | जड़ | root | इसे काटो तो हाथ लाल हो जाते हैं। | It turns your hands red when you cut it. | एक तरह के चुकंदर से चीनी भी बनती है। | Sugar can be made from one kind of it.
+आलू | potato | तना | stem | इससे चिप्स बनते हैं और यह समोसे के अंदर भरा जाता है। | Chips and the filling of samosas are made from it. | यह ज़मीन के नीचे होता है, पर इस पर आँखें निकलती हैं, जो जड़ पर कभी नहीं निकलतीं। | It grows under the ground, but it has buds, and roots never have buds.
+अदरक | ginger | तना | stem | इसे सर्दी में चाय में कूटकर डालते हैं। | We crush it into tea in winter. | यह ज़मीन के अंदर लेटकर बढ़ता है, इसलिए लोग इसे जड़ समझ लेते हैं। | It grows lying under the soil, so many people take it for a root.
+गन्ना/गन्ने | sugar cane | तना | stem | इसे छीलकर चूसते हैं और इसका रस ठंडा पीते हैं। | We peel and chew it and drink its cold juice. | इसी मोटे डंडे में पौधा अपनी मिठास रखता है। | The plant keeps its sweetness in this thick stick.
+पालक | spinach | पत्ती | leaf | यह हरा होता है और पनीर के साथ बनता है। | It is green and cooked with paneer. | पत्तियाँ धूप से खाना बनाती हैं, इसलिए हरी होती हैं। | Leaves make food from sunlight. That is why they are green.
+पत्तागोभी | cabbage | पत्ती | leaf | यह गोल होती है और चाउमीन में डालते हैं। | It is round, and we put it into noodles. | एक के ऊपर एक दर्जनों परतें लिपटी होती हैं, खोलकर देखो। | Dozens of layers are wrapped around each other. Open one and see.
+पुदीना/पुदीने | mint | पत्ती | leaf | इसकी हरी चटनी बनती है और टूथपेस्ट में इसकी ख़ुशबू होती है। | Green chutney is made from it, and toothpaste smells of it. | हाथ से मसलो तो ठंडी ख़ुशबू बाहर आती है। | Rub it between your fingers, and a cool smell comes out.
+फूलगोभी | cauliflower | फूल | flower | यह सफ़ेद होती है और आलू के साथ सब्ज़ी बनती है। | It is white and often cooked with potatoes. | इसे खिलने से पहले ही तोड़ लेते हैं। | It is picked before it opens.
+ब्रोकली | broccoli | फूल | flower | यह छोटे हरे पेड़ जैसी दिखती है। | It looks like a little green tree. | इसे छोड़ दो तो इस पर पीले रंग खिल जाएँगे। | Leave it in the garden, and it turns yellow all over.
+टमाटर | tomato | फल | fruit | यह लाल और रसीला होता है और इससे केचप बनता है। | It is red and juicy, and ketchup is made from it. | जिसके अंदर बीज हों, वह फल है। सब्ज़ी वाले के पास मिलता है, फिर भी! | What has seeds inside is a fruit, even if the vegetable man sells it.
+खीरा/खीरे | cucumber | फल | fruit | यह लंबा और ठंडा होता है और सलाद में कच्चा खाते हैं। | It is long and cool, and we eat it raw in salad. | इसे काटो, बीच में बीज दिखेंगे। | Cut it and you see the seeds in the middle.
+भिंडी | ladyfinger | फल | fruit | यह हरी होती है और काटने पर चिपचिपी लगती है। | It is green and gets sticky when you cut it. | इसके अंदर सफ़ेद मोती जैसे बीज लाइन में बैठे होते हैं। | White seeds sit inside like pearls in a row.
+मटर | pea | बीज | seed | यह हरी गोल होती है और छिलके से निकालते हुए बच्चे खा जाते हैं। | It is green and round, and children eat it while they open the pods. | इसे मिट्टी में दबाओ तो नया पौधा उग आएगा। | Put it into soil, and a new plant will grow.
+राजमा | kidney bean | बीज | seed | यह लाल भूरा होता है और रविवार को चावल के साथ बनता है। | It is red brown and tastes best with rice on a Sunday. | रात भर भिगोने से यह जाग जाता है और नरम हो जाता है। | A night in water wakes it up and makes it soft.
+
+# 024 | जानवरों की ख़ास ताक़त | Special powers of animals
+> {o} की ख़ास बात: यह {a}। | The special thing about a {k}: it {a}.
+? {o} की ख़ास बात क्या है? | What is special about a {k}?
+? कौन सा जानवर {a}? | Which animal {a}?
+? इसकी ख़ास बात क्या है? | What is special about it?
+गिरगिट | chameleon | रंग बदल लेता है | changes its colour | इसकी दोनों आँखें अलग अलग तरफ़ देख सकती हैं। | Its two eyes can look in two directions. | वह छिपने के साथ साथ अपना मूड बताने के लिए भी ऐसा करता है। | It does this to hide and also to show its mood.
+ऊँट | camel | कूबड़ में चर्बी जमा रखता है | stores fat in its hump | यह रेत में चलता है और इसकी पलकें बहुत लंबी होती हैं। | It walks through sand and has very long eyelashes. | खाना न मिले तो शरीर इसी चर्बी से ताकत लेता है। | When there is no food, the body takes strength from it.
+चमगादड़ | bat | उलटा लटककर सोता है | sleeps hanging upside down | यह रात को उड़ता है और कानों से रास्ता ढूँढता है। | It flies at night and finds the way with its ears. | इसके पंजे लटकते ही अपने आप बंद हो जाते हैं, इसलिए गिरता नहीं। | Its claws lock by themselves, so it does not fall.
+उल्लू | owl | गर्दन लगभग पूरी पीछे घुमा लेता है | turns its head almost all the way round | इसकी आँखें बड़ी और गोल होती हैं और यह रात में शिकार करता है। | It has large round eyes and hunts at night. | उसकी आँखें हिल नहीं सकतीं, इसलिए सिर घुमाना पड़ता है। | Its eyes cannot move, so it must turn its head.
+कंगारू | kangaroo | बच्चे को पेट की थैली में रखता है | carries its baby in a pouch | यह ऑस्ट्रेलिया में रहता है और लंबी छलाँग लगाता है। | It lives in Australia and makes huge jumps. | जन्म के समय बच्चा सिर्फ़ मटर के दाने जितना होता है। | At birth the baby is only as big as a bean.
+मकड़ी | spider | अपने शरीर से धागा निकालती है | pulls thread out of its own body | इसके आठ पैर होते हैं और यह कोने में बैठकर इंतज़ार करती है। | It has eight legs and waits in a corner. | यह धागा उतने ही मोटे लोहे के तार से भी मज़बूत होता है। | This thread is stronger than a steel wire of the same size.
+पेंगुइन | penguin | पंख होकर भी उड़ नहीं सकता | has wings but cannot fly | यह बर्फ़ पर पेट के बल फिसलता है। | It slides over the ice on its belly. | पानी में यही पंख चप्पू बन जाते हैं और वह बहुत तेज़ तैरता है। | In the water the wings become paddles, and it swims very fast.
+जुगनू | firefly | अँधेरे में चमकता है | glows in the dark | यह छोटा कीड़ा है, जो बारिश के दिनों में रात को दिखता है। | It is a tiny insect that you see on rainy nights. | उसकी रोशनी गर्म नहीं होती, छूने पर भी नहीं जलाती। | Its light is cold and does not burn you.
+साही | porcupine | दुश्मन को काँटे दिखाता है | shows its sharp spikes to enemies | इसके शरीर पर काले सफ़ेद लंबे तिनके जैसे होते हैं। | Long black and white needles stand on its body. | शेर भी इससे पंगा लेने से पहले सोचता है। | Even a lion thinks twice before it comes near.
+डॉल्फ़िन | dolphin | एक आँख खोलकर सोती है | sleeps with one eye open | यह समुद्र में कूदती है और बहुत होशियार मानी जाती है। | It leaps out of the sea and is known to be very clever. | आधा दिमाग़ सोता है और आधा जागता है, ताकि साँस लेना न भूले। | One half of its brain stays awake so that it does not forget to breathe.
+जिराफ़ | giraffe | जीभ से अपना कान साफ़ कर लेता है | cleans its ears with its tongue | इसकी गर्दन पेड़ जितनी ऊँची होती है। | Its neck reaches as high as a tree. | उसकी जीभ लगभग आधा मीटर लंबी और नीली काली होती है। | Its tongue is about half a metre long and dark blue.
+हाथी | elephant | नाक से पानी भरकर नहाता है | takes a shower with its nose | यह ज़मीन का सबसे भारी जानवर है। | It is the heaviest animal on land. | सूँड़ में दस लीटर तक पानी आ जाता है। | Up to ten litres of water fit into the trunk.
+कछुआ/कछुए | tortoise | सौ साल से भी ज़्यादा जी सकता है | can live for more than a hundred years | यह धीरे चलता है और कहानी में खरगोश से जीत गया था। | It walks slowly, and in the story it won against the hare. | जोनाथन नाम का एक 190 साल से भी बड़ा है। | One called Jonathan is more than 190 years old.
+मेंढक | frog | त्वचा से पानी पी लेता है | drinks water through its skin | यह बारिश में टर्र टर्र करता है। | It sings loudly in the rain. | इसीलिए उसकी त्वचा हमेशा गीली रहनी चाहिए। | That is why its skin must always stay wet.
+चींटी | ant | अपने से कई गुना भारी चीज़ उठा लेती है | lifts things many times heavier than itself | यह लाइन में चलती है और मिठाई ढूँढ लेती है। | It walks in a line and finds every sweet. | तुम इतने ताकतवर होते तो एक गाड़ी उठा लेते। | If you were that strong, you could lift a car.
+छिपकली | lizard | पूँछ छोड़कर भाग जाती है | drops its tail and runs away | यह दीवार पर चलती है और कीड़े खाती है। | It walks on the wall and eats insects. | कुछ हफ़्तों में नई पूँछ उग आती है। | After some weeks a new tail grows.
+
+# 025 | राज्यों के नृत्य | Dances of the states
+> {k} {a} का नृत्य है। | {k} is a dance of {a}.
+? {k} कहाँ का नृत्य है? | Where does the dance {k} come from?
+? इनमें से {a} का नृत्य कौन सा है? | Which of these is a dance of {a}?
+? यह कहाँ का नृत्य है? | Where does this dance come from?
+भांगड़ा | Bhangra | पंजाब | Punjab | इसमें ढोल बजता है और लोग कंधे उचकाकर उछलते हैं। | A big drum plays, and people jump and shake their shoulders. | किसान पहले इसे गेहूँ कटने की ख़ुशी में करते थे। | Farmers first danced it when the wheat was cut.
+गरबा | Garba | गुजरात | Gujarat | इसे नौ रातों तक दीये के चारों ओर गोल घूमकर करते हैं। | For nine nights people move in a circle around a lamp. | गरबा वह मटका है, जिसमें दीया रखा जाता है। | Garba is the pot in which the lamp stands.
+घूमर | Ghoomar | राजस्थान | Rajasthan | इसमें औरतें बड़ा घाघरा पहनकर गोल गोल घूमती हैं। | Women in wide skirts spin round and round. | घूमना से ही घूमर बना है। | The name comes from the Hindi word for turning.
+लावणी | Lavani | महाराष्ट्र | Maharashtra | इसमें नौ गज़ की साड़ी पहनते हैं और ढोलकी तेज़ बजती है। | Dancers wear a sari of nine yards, and the drum is fast. | पहले यह थके हुए सैनिकों का मन बहलाने के लिए होता था। | Long ago it cheered up tired soldiers.
+भरतनाट्यम | Bharatanatyam | तमिलनाडु | Tamil Nadu | इसमें घुटने मोड़कर पैर पटकते हैं और आँखों से कहानी कहते हैं। | Dancers bend their knees, stamp their feet and tell a story with their eyes. | यह दो हज़ार साल पुराना है और मंदिरों में शुरू हुआ। | It is about two thousand years old and began in temples.
+कथकली | Kathakali | केरल | Kerala | इसमें चेहरा हरे रंग से रंगते हैं और बड़ा मुकुट पहनते हैं। | The face is painted green, and the crown is huge. | सजने में ही तीन चार घंटे लग जाते हैं। | Getting ready alone takes three or four hours.
+कुचिपुड़ी | Kuchipudi | आंध्र प्रदेश | Andhra Pradesh | इसमें पीतल की थाली के किनारे पर खड़े होकर नाचते हैं। | Dancers stand on the edge of a brass plate. | यह नाम एक गाँव का है, जहाँ से यह शुरू हुआ। | It is named after the village where it began.
+गोटीपुआ | Gotipua | ओडिशा | Odisha | इसमें छोटे लड़के शरीर को मोड़कर कठिन मूर्तियाँ बनाते हैं। | Young boys bend themselves into difficult figures. | गोटी का मतलब एक और पुआ का मतलब लड़का। | Goti means one and pua means boy.
+बिहू | Bihu | असम | Assam | अप्रैल में नए साल पर लड़के लड़कियाँ ढोल और पेपा के साथ नाचते हैं। | In April boys and girls dance it for the new year with a drum and a horn. | पेपा भैंस के सींग से बना बाजा है। | The horn is made from the horn of a buffalo.
+यक्षगान | Yakshagana | कर्नाटक | Karnataka | यह रात भर चलता है और इसमें नाच के साथ नाटक भी होता है। | It goes on all night and is a dance and a play at once. | इसमें रामायण और महाभारत की कहानियाँ दिखाते हैं। | It tells stories from the Ramayana and the Mahabharata.
+नाटी | Nati | हिमाचल प्रदेश | Himachal Pradesh | पहाड़ के लोग टोपी पहनकर हाथ पकड़ते हैं और धीरे धीरे झूमते हैं। | People of the hills wear caps, hold hands and sway slowly. | कुल्लू में एक बार लगभग दस हज़ार औरतों ने इसे साथ किया था। | In Kullu almost ten thousand women once danced it together.
+चेराव | Cheraw | मिज़ोरम | Mizoram | इसमें बाँस की डंडियाँ खुलती और बंद होती हैं, और पैर बीच में से निकलते हैं। | Bamboo sticks open and close while feet jump between them. | ज़रा सी देर हुई तो पैर फँस जाएगा! | One moment too late and your foot is caught!
+राउत नाचा | Raut Nacha | छत्तीसगढ़ | Chhattisgarh | यह दिवाली के बाद गाय चराने वाले लाठी लेकर करते हैं। | After Diwali men who look after cows dance it with sticks. | वे अपने आप को कृष्ण के साथी मानते हैं। | They think of themselves as friends of Krishna.
+कथक | Kathak | उत्तर प्रदेश | Uttar Pradesh | इसमें सौ से ज़्यादा घुँघरू बाँधकर तेज़ चक्कर लगाते हैं। | Dancers wear more than a hundred bells and spin very fast. | कथा का मतलब कहानी, इसलिए यह कहानी कहने वाला नृत्य है। | Katha means story, so this dance tells stories.
+होजागिरी | Hojagiri | त्रिपुरा | Tripura | लड़कियाँ सिर पर बोतल और दीया रखकर घड़े पर खड़ी होती हैं। | Girls stand on a pot with a bottle and a lamp on the head. | इसमें कमर के नीचे का हिस्सा ही ज़्यादा हिलता है, सिर बिल्कुल नहीं। | The head must stay perfectly still.
+पेरिनी | Perini | तेलंगाना | Telangana | पुराने समय में योद्धा लड़ाई पर जाने से पहले इसे करते थे। | Long ago warriors danced it before they went to battle. | यह शिव जी के लिए होता है और ढोल बहुत ज़ोर से बजते हैं। | It is for Shiva, and the drums are very loud.
+
+# 026 | काम वाली गाड़ियाँ | Vehicles and their work
+> {o} का काम है {a}। | A {k} is there to {a}.
+? {o} का काम क्या है? | What is a {k} there for?
+? {a}, यह किसका काम है? | Which one is there to {a}?
+? इसका काम क्या है? | What is it there for?
+एम्बुलेंस | ambulance | मरीज़ को जल्दी अस्पताल पहुँचाना | bring sick people to hospital fast | यह सफ़ेद होती है और भारत में 108 पर फ़ोन करने से आती है। | It is white, and in India it comes when you call 108. | आगे नाम उलटा लिखा होता है, ताकि आगे वाली गाड़ी के शीशे में सीधा दिखे। | Its name is written the wrong way round, so that a driver reads it in the mirror.
+दमकल गाड़ी | fire engine | आग पर पानी डालना | pour water on a fire | यह लाल होती है और इस पर सीढ़ी लगी होती है। | It is red and carries a ladder. | इसमें हज़ारों लीटर पानी भरा रहता है। | It carries thousands of litres of water.
+ट्रैक्टर | tractor | खेत जोतना | plough the field | इसके पीछे के पहिए बहुत बड़े होते हैं। | Its back wheels are very big. | बड़े पहिए गीली मिट्टी में नहीं फँसते। | Big wheels do not get stuck in wet soil.
+बुलडोज़र | bulldozer | मिट्टी को धकेलकर हटाना | push away heaps of soil | इसके आगे लोहे की चौड़ी पट्टी लगी होती है। | It has a wide iron blade in front. | पहियों की जगह इसमें लोहे की पट्टियाँ घूमती हैं। | It rolls on iron belts and not on wheels.
+क्रेन | crane | भारी चीज़ को ऊपर उठाना | lift heavy things high up | इसकी लंबी गर्दन और नीचे लटकता हुक होता है। | It has a long neck and a hook that hangs down. | ऊँची इमारत बनाते समय लोहा इसी से ऊपर जाता है। | It takes the iron up when a tall house is built.
+पनडुब्बी | submarine | पानी के नीचे चलना | travel under the water | इसमें एक लंबी नली से ऊपर का नज़ारा देखते हैं। | The people inside look up through a long tube. | पानी अंदर भरो तो नीचे जाती है, निकालो तो ऊपर आती है। | It lets water in to sink and pumps it out to rise.
+हेलीकॉप्टर | helicopter | बिना रनवे के कहीं भी उतरना | land where there is no runway | इसके सिर पर बड़ा पंखा घूमता है। | A big fan turns on top of it. | बाढ़ में छत पर फँसे लोगों को यही बचाता है। | In a flood it saves people from their roofs.
+रॉकेट | rocket | अंतरिक्ष में सामान पहुँचाना | carry things into space | इसे छोड़ने से पहले दस से एक तक गिनते हैं। | People count down before it starts. | यह नीचे की ओर गैस फेंकता है, इसलिए ऊपर जाता है। | It pushes gas down, and so it goes up.
+टैंकर | tanker | पानी या तेल ढोना | carry water or oil | इसके पीछे एक लंबी गोल टंकी होती है। | A long round tank lies on its back. | गर्मी में जिस गली में नल सूख जाए, वहाँ यह आता है। | In summer it comes to streets where the taps are dry.
+मालगाड़ी | goods train | कोयला और अनाज ढोना | carry coal and grain | इसमें खिड़की नहीं होती और डिब्बे गिनते गिनते थक जाते हैं। | It has no windows and so many wagons that you get tired of counting. | एक ही बार में यह सैकड़ों ट्रकों का सामान ले जाती है। | It takes as much as hundreds of trucks at once.
+मेट्रो | metro train | शहर में लोगों को जाम से बचाना | take people through the city without a jam | यह ज़मीन के नीचे या ऊँचे पुल पर चलती है और बिजली से चलती है। | It runs on electricity, under the ground or on a high bridge. | दरवाज़े अपने आप खुलते हैं और बताते हैं कि अगला स्टेशन कौन सा है। | Its doors open by themselves, and a voice tells the next station.
+कूड़ा गाड़ी | garbage truck | घरों का कचरा ले जाना | take away the waste of our homes | यह सुबह गाना बजाती हुई गली में आती है। | It comes in the morning and often plays a song. | गीला कचरा हरे डिब्बे में और सूखा नीले में डालो। | Wet waste goes into the green bin and dry waste into the blue one.
+स्कूल बस | school bus | बच्चों को पढ़ने के लिए ले जाना | take children to their lessons | यह पीली होती है और सुबह तुम्हारे मोड़ पर रुकती है। | It is yellow and stops at your corner in the morning. | पीला रंग कोहरे में भी जल्दी दिख जाता है। | Yellow is easy to see even in fog.
+रोपवे | cable car | तार पर लटककर पहाड़ चढ़ाना | carry people up a hill on a wire | इसमें बैठो तो नीचे पेड़ खिलौने जैसे दिखते हैं। | From it the trees below look like toys. | जहाँ सड़क नहीं बन सकती, वहाँ यह काम आता है। | It helps where no road can be built.
+रोड रोलर | road roller | सड़क को दबाकर समतल करना | press a new road flat | इसका आगे का पहिया लोहे का भारी गोल ड्रम है। | Its front wheel is a heavy iron drum. | गर्म डामर पर यह चलता है, इसलिए सड़क चिकनी बनती है। | It rolls over hot tar and makes it smooth.
+नाव | ferry boat | लोगों को नदी पार कराना | bring people across a river | इसे चप्पू या मोटर से चलाते हैं। | It moves with oars or a small motor. | जिस गाँव में पुल नहीं होता, वहाँ बच्चे इसी से स्कूल जाते हैं। | Where there is no bridge, children go to school in it.
+
+# 027 | देश और उनकी पहचान | Countries and what they are famous for
+> {k} इसके लिए मशहूर है: {a}। | {k} is famous for {a}.
+? {k} किसके लिए मशहूर है? | What is {k} famous for?
+? {a}, यह किस देश में है? | Which country is famous for {a}?
+? यह देश किसके लिए मशहूर है? | What is this country famous for?
+मिस्र | Egypt | पिरामिड | the pyramids | नील नदी यहाँ रेगिस्तान के बीच से बहती है। | The river Nile flows through its desert. | साढ़े चार हज़ार साल पहले राजाओं के लिए ये पत्थर के पहाड़ बने। | They were built for kings four and a half thousand years ago.
+फ़्रांस | France | एफ़िल टावर | the Eiffel Tower | इसकी राजधानी पेरिस है। | Its capital is Paris. | यह लोहे का है और गर्मी में 15 सेंटीमीटर तक लंबा हो जाता है। | It is made of iron and grows up to 15 centimetres in summer.
+चीन | China | बहुत लंबी दीवार | the Great Wall | पांडा सिर्फ़ इसी देश के जंगलों में मिलते हैं। | Wild pandas live only in this country. | यह बीस हज़ार किलोमीटर से भी लंबी है। | It is more than twenty thousand kilometres long.
+इटली | Italy | पीसा की झुकी हुई मीनार | the Leaning Tower of Pisa | पिज़्ज़ा और पास्ता यहीं से आए हैं। | Pizza and pasta come from there. | नीचे की ज़मीन नरम थी, इसलिए बनते बनते ही टेढ़ी हो गई। | The ground was soft, so it began to lean while it was built.
+अमेरिका | the United States | स्टैच्यू ऑफ़ लिबर्टी | the Statue of Liberty | नासा और डिज़्नीलैंड इसी देश में हैं। | NASA and Disneyland are in this country. | हाथ में मशाल लिए यह मूर्ति फ़्रांस ने तोहफ़े में दी थी। | This lady with a torch was a present from France.
+ब्रिटेन | Britain | बिग बेन की घड़ी | the clock tower Big Ben | यहाँ के लोग शाम की चाय के बहुत शौक़ीन हैं। | People there love their afternoon tea. | असल में बिग बेन अंदर की बड़ी घंटी का नाम है। | Big Ben is really the name of the great bell inside.
+जापान | Japan | फ़ूजी पहाड़ | Mount Fuji | बुलेट ट्रेन और कार्टून एनिमे यहीं से हैं। | Bullet trains and anime cartoons come from there. | यह एक सोता हुआ ज्वालामुखी है, जिसकी चोटी पर बर्फ़ रहती है। | It is a sleeping volcano with snow on its top.
+ऑस्ट्रेलिया | Australia | कंगारू | kangaroos | सिडनी का सीप जैसा ओपेरा हाउस इसी देश में है। | The opera house of Sydney, which looks like shells, is there. | वहाँ इंसानों से भी ज़्यादा कंगारू हैं। | There are more of them than people.
+नेपाल | Nepal | माउंट एवरेस्ट | Mount Everest | यहाँ बुद्ध का जन्म लुंबिनी में हुआ था। | Buddha was born there in Lumbini. | वहाँ के लोग इसे सागरमाथा कहते हैं। | People there call it Sagarmatha.
+ब्राज़ील | Brazil | पहाड़ पर बाँहें फैलाए मूर्ति | the statue with open arms on a hill | यहाँ का फ़ुटबॉल और कार्निवल देखने लायक है। | Its football and its carnival are great to watch. | यह रियो शहर को ऊपर से गले लगाती हुई लगती है। | It seems to hug the city of Rio from above.
+रूस | Russia | रंग बिरंगे प्याज़ जैसे गुंबद | colourful domes like onions | यहाँ की बैकाल दुनिया की सबसे गहरी झील है। | Its Lake Baikal is the deepest in the world. | गोल गुंबद पर बर्फ़ टिकती नहीं, फिसल जाती है। | Snow slides off such a round roof.
+स्विट्ज़रलैंड | Switzerland | घड़ियाँ और चॉकलेट | watches and chocolate | आल्प्स के बर्फ़ीले पहाड़ इसी देश में हैं। | The snowy Alps are in this country. | वहाँ गायों के गले में बड़ी घंटी बँधी होती है और दूध बहुत होता है। | Cows with big bells give the milk for it.
+केन्या | Kenya | जंगली जानवरों की सफ़ारी | safaris with wild animals | यहाँ के धावक मैराथन में अक्सर जीतते हैं। | Its runners often win the marathon. | लाखों जानवर हर साल एक साथ घास ढूँढने निकलते हैं। | Every year millions of animals walk together to find grass.
+श्रीलंका | Sri Lanka | सीलोन की चाय | Ceylon tea | यह भारत के दक्षिण में एक द्वीप है। | It is an island south of India. | इस देश का पुराना नाम सीलोन था। | The old name of the country was Ceylon.
+कंबोडिया | Cambodia | अंकोरवाट मंदिर | the temple of Angkor Wat | इसके झंडे पर एक मंदिर बना है। | There is a building on its flag. | यह दुनिया का सबसे बड़ा मंदिर है और विष्णु के लिए बना था। | It is the largest temple in the world and was built for Vishnu.
+यूएई | the Emirates | बुर्ज ख़लीफ़ा | the Burj Khalifa | दुबई शहर इसी देश में है। | The city of Dubai is in this country. | यह दुनिया की सबसे ऊँची इमारत है। | It is the tallest building in the world.
+
+# 028 | ख़ास दिन और तारीख़ें | Special days and dates
+> {k} {a} को होता है। | {k} is on {a}.
+? {k} किस तारीख़ को होता है? | On which date is {k}?
+? {a} को क्या होता है? | What is on {a}?
+? यह दिन किस तारीख़ को आता है? | On which date is this day?
+गणतंत्र दिवस | Republic Day | 26 जनवरी | 26 January | दिल्ली में बड़ी परेड निकलती है। | There is a big parade in Delhi. | सन 1950 में इसी दिन हमारा संविधान लागू हुआ। | On this day in 1950 our constitution began.
+स्वतंत्रता दिवस | Independence Day | 15 अगस्त | 15 August | लाल किले पर झंडा फहराया जाता है। | The flag is raised at the Red Fort. | सन 1947 में इसी दिन अंग्रेज़ों का राज ख़त्म हुआ। | On this day in 1947 British rule ended.
+गांधी जयंती | Gandhi Jayanti | 2 अक्टूबर | 2 October | इस दिन लोग सफ़ाई करते हैं और बापू को याद करते हैं। | People clean their streets and remember Bapu. | पूरी दुनिया इसे अहिंसा दिवस के रूप में मनाती है। | The whole world keeps it as the day of peace.
+बाल दिवस | Children's Day | 14 नवंबर | 14 November | यह चाचा नेहरू का जन्मदिन है। | It is the birthday of Chacha Nehru. | वे कोट पर गुलाब लगाते थे और छोटे दोस्तों से बहुत प्यार करते थे। | He wore a rose on his coat and loved the little ones.
+शिक्षक दिवस | Teachers' Day | 5 सितंबर | 5 September | इस दिन बच्चे अपनी मैडम को कार्ड देते हैं। | Children give a card to their madam. | यह डॉक्टर राधाकृष्णन का जन्मदिन है, जो पढ़ाते भी थे और राष्ट्रपति भी बने। | It is the birthday of Dr Radhakrishnan, who taught and later became President.
+विज्ञान दिवस | Science Day | 28 फ़रवरी | 28 February | इस दिन सी वी रमन ने अपनी खोज बताई थी। | On this day C. V. Raman told the world what he had found. | स्कूल में मॉडल और प्रयोग दिखाए जाते हैं। | Schools show models and experiments.
+महिला दिवस | Women's Day | 8 मार्च | 8 March | यह माँ, बहन और हर लड़की के सम्मान का दिन है। | It honours mothers, sisters and all girls. | इस दिन मम्मी को आराम दो और खुद चाय बनाओ। | Let your mother rest on this day.
+पर्यावरण दिवस | Environment Day | 5 जून | 5 June | इस दिन लोग पेड़ लगाते हैं। | People plant trees on it. | बारिश आने वाली होती है, इसलिए लगाया पौधा जल्दी जड़ पकड़ता है। | The rains are near, so a new plant grows well.
+पृथ्वी दिवस | Earth Day | 22 अप्रैल | 22 April | इस दिन लोग कचरा कम करने और धरती को बचाने की बात करते हैं। | People talk about less waste and saving our planet. | हमारे पास रहने के लिए यही एक घर है। | It is the only home we have.
+योग दिवस | Yoga Day | 21 जून | 21 June | लाखों लोग मैदान में चटाई बिछाकर आसन करते हैं। | Thousands of people spread mats and stretch together. | यह साल का सबसे लंबा दिन होता है। | It is the longest day of the year.
+खेल दिवस | Sports Day | 29 अगस्त | 29 August | यह हॉकी के जादूगर ध्यानचंद का जन्मदिन है। | It is the birthday of the hockey wizard Dhyan Chand. | इस दिन अच्छे खिलाड़ियों को पुरस्कार मिलते हैं। | Good players get their awards on this day.
+क्रिसमस | Christmas | 25 दिसंबर | 25 December | इस दिन सांता और सजा हुआ पेड़ दिखता है। | You see Santa and a tree with lights. | साल ख़त्म होने से छह दिन पहले आता है। | It comes six days before the year ends.
+नया साल | New Year's Day | 1 जनवरी | 1 January | रात के बारह बजे सब एक दूसरे को बधाई देते हैं। | At midnight everybody wishes each other well. | कैलेंडर का पहला पन्ना यहीं से शुरू होता है। | The first page of the calendar begins here.
+हिंदी दिवस | Hindi Day | 14 सितंबर | 14 September | इस दिन स्कूल में कविता और भाषण होते हैं। | Schools hold poems and speeches in our own language. | सन 1949 में इसी दिन इसे भारत की राजभाषा चुना गया। | On this day in 1949 it was chosen as an official language.
+मज़दूर दिवस | Labour Day | 1 मई | 1 May | यह मेहनत करने वाले हर आदमी को धन्यवाद कहने का दिन है। | It says thank you to everybody who works hard. | पहले लोग दिन में बारह घंटे से ज़्यादा काम करते थे, इसी दिन से आठ घंटे की माँग शुरू हुई। | Workers once asked on this day for a working day of eight hours.
+सेना दिवस | Army Day | 15 जनवरी | 15 January | यह हमारे बहादुर जवानों का दिन है। | It is the day of our brave soldiers. | सन 1949 में जनरल करिअप्पा सेना के पहले भारतीय प्रमुख बने। | On this day in 1949 General Cariappa became the first Indian chief.
+
+# 029 | ऐसा क्यों होता है | Why does it happen
+> {k} इस वजह से होता है: {a}। | The reason for {k}: {a}.
+? {k} क्यों होता है? | What is the reason for {k}?
+? {a}, इससे क्या होता है? | {a}. What comes from this?
+? यह क्यों होता है? | What is the reason for it?
+इंद्रधनुष | a rainbow | बूँदें धूप को सात रंगों में बाँट देती हैं | drops split the sunlight into seven colours | यह बारिश के बाद आसमान में रंगीन पुल जैसा दिखता है। | After rain it looks like a coloured bridge in the sky. | इसे देखने के लिए सूरज तुम्हारी पीठ के पीछे होना चाहिए। | To see it, the sun must be behind your back.
+भूकंप | an earthquake | ज़मीन के अंदर की चट्टानें खिसकती हैं | rocks deep in the ground slip | इसमें पंखे और अलमारी अपने आप हिलने लगते हैं। | Fans and cupboards begin to shake by themselves. | ऐसे में मेज़ के नीचे छिपो और लिफ़्ट में मत जाओ। | Hide under a table and never use the lift.
+दिन और रात का आना | day and night | पृथ्वी अपनी जगह पर गोल घूमती है | the Earth spins around itself | इसकी वजह से हम कभी जागते हैं और कभी सोते हैं। | Because of it we wake up and go to bed. | एक चक्कर में 24 घंटे लगते हैं। | One turn takes 24 hours.
+गर्मी और सर्दी का मौसम | summer and winter | पृथ्वी झुककर सूरज का चक्कर लगाती है | the Earth goes around the sun with a tilt | इसकी वजह से कभी स्वेटर और कभी पंखा निकलता है। | Because of it we need a sweater and then a fan. | जो हिस्सा सूरज की ओर झुका हो, वहाँ गर्मी होती है। | The half that leans to the sun is warm.
+समुद्र में ज्वार | the tide of the sea | चाँद पानी को अपनी ओर खींचता है | the moon pulls the water | किनारे का पानी दिन में दो बार ऊपर आता और नीचे जाता है। | At the beach the water rises and falls twice a day. | इसलिए रेत का महल थोड़ी ऊपर बनाओ। | So build your sand castle a bit higher up.
+बादल का बनना | clouds | भाप ऊपर जाकर ठंडी हो जाती है | steam rises and gets cold | ये रुई के ढेर जैसे आसमान में तैरते हैं। | They float in the sky like heaps of cotton. | चाय के कप से उठती भाप भी वैसा ही छोटा सा करती है। | The steam over a cup of tea does the same in a small way.
+सुबह की ओस | morning dew | हवा की नमी ठंडी घास पर जम जाती है | wet air settles on the cold grass | सुबह घास पर चलो तो पैर गीले हो जाते हैं, बिना बारिश के। | Your feet get wet in the morning even without rain. | ठंडी बोतल फ्रिज से निकालो, उस पर भी ऐसी बूँदें आती हैं। | A cold bottle from the fridge gets such drops too.
+आसमान में बिजली | lightning | बादलों में बर्फ़ के टुकड़े रगड़ खाते हैं | bits of ice rub in the clouds | यह एक पल के लिए सब सफ़ेद कर देती है। | For a moment it makes everything white. | ऐसे में पेड़ के नीचे मत खड़े हो। | Never stand under a tree then.
+बादल का गरजना | thunder | हवा अचानक बहुत गर्म होकर फैलती है | air gets hot and spreads all at once | यह चमक के बाद धड़ाम की आवाज़ है। | It is the loud bang after the flash. | चमक के बाद गिनती करो। तीन तक गिने, तो वह लगभग एक किलोमीटर दूर थी। | Count after the flash. Three seconds mean about one kilometre.
+सूर्य ग्रहण | a solar eclipse | चाँद बीच में आकर सूरज को ढक लेता है | the moon stands before the sun | इसमें दिन में भी थोड़ी देर अँधेरा हो जाता है। | For a short time it gets dark in the middle of the day. | इसे बिना ख़ास चश्मे के कभी मत देखना। | Never look at it without special glasses.
+चंद्र ग्रहण | a lunar eclipse | पृथ्वी की परछाईं चाँद पर पड़ती है | the shadow of the Earth falls on the moon | इसमें पूरा गोल चाँद लाल सा हो जाता है। | A full moon turns dark and reddish. | इसे सीधे आँखों से देख सकते हो, कोई ख़तरा नहीं। | You can look at this one with your bare eyes.
+आसमान का नीला दिखना | the blue sky | हवा नीली रोशनी को सबसे ज़्यादा बिखेरती है | air scatters blue light the most | इसकी वजह से चित्र में हम ऊपर यही रंग भरते हैं। | Because of it we paint the top of a picture in this colour. | शाम को रोशनी लंबा रास्ता आती है, तब लाल ही बचता है। | In the evening light has a longer way, and mostly red is left.
+समुद्र की लहरें उठना | waves on the sea | हवा पानी को धक्का देती है | wind pushes the water | ये किनारे पर आकर झाग बन जाती हैं। | They come to the beach and turn into foam. | थाली में पानी लो और फूँक मारो, छोटी सी लहर बन जाएगी। | Blow over water in a plate, and you make a small one.
+गूँज का सुनाई देना | an echo | आवाज़ टकराकर वापस आती है | sound hits something and comes back | पहाड़ में अपना नाम पुकारो तो कोई वही दोहराता है। | Call your name in the hills, and somebody repeats it. | ख़ाली कमरे में भी ऐसा होता है, सामान भरने पर नहीं। | It happens in an empty room too, but not when it is full of things.
+लोहे पर ज़ंग लगना | rust on iron | पानी और हवा मिलकर लोहे को खाते हैं | water and air eat into the metal | पुरानी साइकिल पर भूरा पाउडर जम जाता है। | A brown powder covers an old bicycle. | रंग या तेल लगाने से पानी अंदर नहीं पहुँचता। | Paint or oil keeps the water away.
+ज्वालामुखी का फटना | a volcano | पिघली चट्टान ज़मीन से बाहर निकलती है | melted rock pushes out of the ground | इसमें पहाड़ के मुँह से आग जैसी धारा बहती है। | A stream like fire runs out of the mouth of a mountain. | भारत में एक ही जागता हुआ है, अंडमान के बैरन द्वीप पर। | India has only one that is awake, on Barren Island.
+
+# 030 | देश किस महाद्वीप में है | Countries and continents
+> {k} इस महाद्वीप में है: {a}। | {k} is in {a}.
+? {k} किस महाद्वीप में है? | On which continent is {k}?
+? इनमें से कौन सा देश {a} में है? | Which of these countries is in {a}?
+? यह देश किस महाद्वीप में है? | On which continent is this country?
+भारत | India | एशिया | Asia | यहाँ ताजमहल है और दुनिया में सबसे ज़्यादा लोग हैं। | It has the Taj Mahal and the most people of all. | हमारा महाद्वीप सबसे बड़ा है। | Our continent is the largest one.
+चीन | China | एशिया | Asia | यहाँ लंबी दीवार और पांडा हैं। | It has the Great Wall and pandas. | यह हमारा पड़ोसी है, बीच में हिमालय खड़ा है। | It is our neighbour, with the Himalaya in between.
+जापान | Japan | एशिया | Asia | यह हज़ारों द्वीपों से बना है और यहाँ सुशी खाते हैं। | It is made of thousands of islands, and people eat sushi. | सूरज एशिया में सबसे पहले यहाँ के आसपास निकलता है। | The sun rises here earlier than in most of the continent.
+नेपाल | Nepal | एशिया | Asia | इसका झंडा दो तिकोनों से बना है। | Its flag is made of two triangles. | यह भारत और चीन के बीच में है। | It lies between India and China.
+मिस्र | Egypt | अफ़्रीका | Africa | यहाँ पिरामिड और ममी हैं। | It has pyramids and mummies. | यह महाद्वीप के बिल्कुल ऊपर के कोने में है। | It is right at the top corner of the continent.
+केन्या | Kenya | अफ़्रीका | Africa | यहाँ सफ़ारी में शेर, हाथी और ज़ेबरा दिखते हैं। | On safari you see lions, elephants and zebras. | इसके बीच से वह रेखा जाती है, जो पृथ्वी को दो हिस्सों में बाँटती है। | The line that cuts the Earth into two halves runs through it.
+नाइजीरिया | Nigeria | अफ़्रीका | Africa | इस महाद्वीप में सबसे ज़्यादा लोग इसी देश में रहते हैं। | It has more people than any other country around it. | यहाँ की फ़िल्मों को नॉलीवुड कहते हैं। | Its films are called Nollywood.
+फ़्रांस | France | यूरोप | Europe | यहाँ एफ़िल टावर है। | It has the Eiffel Tower. | नक़्शे में यह छह कोनों वाला दिखता है। | On the map it looks as if it had six corners.
+जर्मनी | Germany | यूरोप | Europe | बीएमडब्ल्यू और एडिडास यहाँ की कंपनियाँ हैं। | BMW and Adidas are companies from there. | इसके नौ पड़ोसी देश हैं, क्योंकि यह बीच में है। | It has nine neighbours because it lies in the middle.
+इटली | Italy | यूरोप | Europe | नक़्शे में यह जूते जैसा दिखता है। | It looks like a boot on the map. | यह जूता एक गेंद जैसे द्वीप को मारता हुआ लगता है। | The boot seems to kick an island like a ball.
+कनाडा | Canada | उत्तरी अमेरिका | North America | इसके झंडे पर मेपल का पत्ता है और यहाँ लाखों झीलें हैं। | Its flag has a maple leaf, and it has millions of lakes. | यह दुनिया का दूसरा सबसे बड़ा देश है। | It is the second largest country in the world.
+मेक्सिको | Mexico | उत्तरी अमेरिका | North America | यहाँ के लोग बड़ी टोपी सोम्ब्रेरो पहनते हैं और टाको खाते हैं। | People there wear the big sombrero hat and eat tacos. | चॉकलेट पीने का शौक यहीं से शुरू हुआ। | People there were among the first to drink chocolate.
+ब्राज़ील | Brazil | दक्षिण अमेरिका | South America | अमेज़न का जंगल ज़्यादातर इसी देश में है। | Most of the Amazon forest is in this country. | यह अपने महाद्वीप का लगभग आधा हिस्सा है। | It fills almost half of its continent.
+अर्जेंटीना | Argentina | दक्षिण अमेरिका | South America | फ़ुटबॉल वाले मेसी इसी देश के हैं। | The footballer Messi comes from this country. | यह नीचे बर्फ़ीले अंटार्कटिका के पास तक जाता है। | It reaches down almost to icy Antarctica.
+न्यूज़ीलैंड | New Zealand | ओशिनिया | Oceania | यहाँ कीवी नाम का पक्षी है, जो उड़ नहीं सकता। | The kiwi, a bird that cannot fly, lives there. | यहाँ लोगों से पाँच गुना ज़्यादा भेड़ें हैं। | It has about five times as many sheep as people.
+फ़िजी | Fiji | ओशिनिया | Oceania | यह गर्म समुद्र में छोटे द्वीपों का देश है, जहाँ बहुत से लोग हिंदी बोलते हैं। | It is a country of small warm islands where many people speak Hindi. | सौ साल से पहले भारत के लोग यहाँ गन्ने के खेतों में काम करने गए थे। | More than a hundred years ago Indians went there to work in the cane fields.

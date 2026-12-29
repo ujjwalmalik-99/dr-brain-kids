@@ -1,0 +1,43 @@
+# 001 | जानवर और उनके बच्चे | Animals and their babies
+> {o} के बच्चे को इंग्लिश में {a} कहते हैं। | The baby of a {k} is called a {a}.
+? {o} के बच्चे को इंग्लिश में क्या कहते हैं? | What is the baby of a {k} called?
+? {a} किसके बच्चे को कहते हैं? | Whose baby is a {a}?
+? इसके बच्चे का इंग्लिश नाम क्या है? | What is its baby called?
+गाय | cow | काफ़ | calf | यह घास खाती है और हमें दूध देती है। | It eats grass and gives us milk. | काफ़ जन्म के एक घंटे में ही खड़ा हो जाता है। | A calf can stand up within about an hour after birth.
+कुत्ता/कुत्ते | dog | पपी | puppy | यह घर की रखवाली करता है और पूँछ हिलाता है। | It guards the house and wags its tail. | पपी जन्म के समय देख नहीं सकता, उसकी आँखें दो हफ़्ते बाद खुलती हैं। | A puppy cannot see at birth. Its eyes open after about two weeks.
+बिल्ली | cat | किटन | kitten | यह म्याऊँ बोलती है और चूहे पकड़ती है। | It says meow and catches mice. | किटन दिन में लगभग अठारह घंटे सोता है। | A kitten sleeps for about eighteen hours a day.
+मुर्गी | hen | चिक | chick | यह अंडे देती है। | It lays the eggs we eat. | चिक अपनी छोटी सी चोंच से अंडा तोड़कर बाहर आता है। | A chick breaks the egg from inside with its tiny beak.
+शेर | lion | कब | cub | इसे जंगल का राजा कहते हैं। | It is called the king of the jungle. | कब के शरीर पर छोटे धब्बे होते हैं, जो बड़े होने पर मिट जाते हैं। | A cub has light spots that fade when it grows up.
+घोड़ा/घोड़े | horse | फ़ोल | foal | यह तेज़ दौड़ता है और लोग इस पर सवारी करते हैं। | It runs fast and people ride on it. | फ़ोल जन्म के कुछ घंटों में माँ के साथ दौड़ने लगता है। | A foal can run with its mother within a few hours.
+भेड़ | sheep | लैंब | lamb | इसके बालों से ऊन बनती है। | Wool is made from its hair. | लैंब अपनी माँ को उसकी आवाज़ से पहचान लेता है। | A lamb knows its mother by her voice.
+बकरी | goat | किड | kid | यह मे मे बोलती है और पत्ते खाती है। | It says maa and loves to eat leaves. | किड का मतलब बच्चा भी होता है। तो तुम भी एक किड हो! | Kid also means child. So you are a kid too!
+बत्तख | duck | डकलिंग | duckling | यह पानी में तैरती है और क्वैक बोलती है। | It swims on ponds and says quack. | डकलिंग अपनी माँ के पीछे एक लाइन में चलते हैं। | Ducklings walk behind their mother in a line.
+मेंढक | frog | टैडपोल | tadpole | यह बारिश में टर्र टर्र करता है। | It croaks when the rain comes. | टैडपोल के पैर नहीं, पूँछ होती है। पैर बाद में निकलते हैं। | A tadpole has a tail and no legs. The legs grow later.
+कंगारू | kangaroo | जोई | joey | यह उछलकर चलता है और इसके पेट पर थैली होती है। | It hops and has a pocket on its belly. | जोई महीनों तक माँ की थैली में रहता है। | A joey lives in its mother's pouch for months.
+हंस | swan | सिग्नेट | cygnet | यह सफ़ेद पक्षी है जिसकी गर्दन लंबी और मुड़ी होती है। | It is a white bird with a long curved neck. | सिग्नेट सफ़ेद नहीं, भूरे रंग का होता है। | A cygnet is not white but grey or brown.
+उल्लू | owl | आउलेट | owlet | यह रात को जागता है और गर्दन बहुत दूर तक घुमाता है। | It is awake at night and can turn its head very far. | आउलेट में आउल यानी उल्लू का नाम छिपा है। | You can see the name of the big bird inside the word owlet.
+खरगोश | rabbit | बनी | bunny | इसके कान लंबे होते हैं और यह गाजर कुतरता है। | It has long ears and nibbles carrots. | प्यार से इसे बनी कहते हैं, असली नाम किट है। | Bunny is the loving name. Its real name is kit.
+हिरन | deer | फ़ॉन | fawn | यह जंगल में छलाँग लगाता है और इसके सिर पर सींग होते हैं। | It leaps through the forest and has branching horns. | फ़ॉन की पीठ पर सफ़ेद बिंदियाँ होती हैं, जिनसे वह घास में छिप जाता है। | A fawn has white spots on its back that hide it in the grass.
+तितली | butterfly | कैटरपिलर | caterpillar | यह फूलों पर उड़ती है और इसके पंख रंगीन होते हैं। | It flies from flower to flower with colourful wings. | कैटरपिलर पहले पत्ते खाता है, फिर सोता है और पंख लेकर निकलता है। | A caterpillar eats leaves, then rests in a case and comes out with wings.
+
+# 002 | कौन क्या काम करता है | People and their work
+> {o} का काम है {a}। | The work of a {k} is {a}.
+? {o} का काम क्या है? | What is the work of a {k}?
+? {a}, यह किसका काम है? | Whose work is {a}?
+? इनका काम क्या है? | What is the work of this person?
+डॉक्टर | doctor | बीमार लोगों को ठीक करना | making sick people well | इनके गले में स्टेथोस्कोप होता है। | This person wears a stethoscope. | स्टेथोस्कोप से दिल की धड़कन सुनाई देती है, इससे बीमारी का पता चलता है। | A stethoscope lets one hear the heart, and that helps to find the illness.
+किसान | farmer | खेत में अनाज उगाना | growing food in the fields | ये ट्रैक्टर या हल से ज़मीन तैयार करते हैं। | This person gets the soil ready with a tractor or a plough. | तुम्हारी थाली की रोटी इनके गेहूँ से बनती है। | The roti on your plate comes from this person's wheat.
+दर्ज़ी | tailor | कपड़े सिलना | sewing clothes | इनके पास कैंची, धागा और नापने का फ़ीता होता है। | This person has scissors, thread and a measuring tape. | पहले नाप लेते हैं, फिर कपड़ा काटते हैं, तभी ड्रेस ठीक बैठती है। | First you are measured, then the cloth is cut, so that the dress fits.
+बढ़ई | carpenter | लकड़ी की चीज़ें बनाना | making things of wood | ये आरी और हथौड़ी से मेज़ और कुर्सी बनाते हैं। | With a saw and a hammer this person makes tables and chairs. | तुम्हारी क्लास की बेंच भी इन्होंने ही बनाई होगी। | The bench in your class was probably made by one.
+डाकिया/डाकिए | postman | चिट्ठी और पार्सल पहुँचाना | bringing letters and parcels | ये घर घर जाकर दरवाज़े की घंटी बजाते हैं। | This person goes from house to house and rings the bell. | पता सही लिखा हो तो चीज़ सही घर पहुँचती है। | When the address is written right, the letter finds the right house.
+पायलट | pilot | हवाई जहाज़ उड़ाना | flying a plane | ये बादलों के ऊपर काम करते हैं। | This person works above the clouds. | जहाज़ में सबसे आगे के कमरे को कॉकपिट कहते हैं, वहीं बैठकर उड़ाते हैं। | The small room in front of the plane is the cockpit. That is where one sits and flies.
+नर्स | nurse | मरीज़ों की देखभाल करना | caring for patients | ये अस्पताल में दवाई और इंजेक्शन देती हैं। | This person gives medicine and injections in a hospital. | डॉक्टर दवाई बताते हैं और ये समय पर देती हैं। | The doctor names the medicine and this person gives it on time.
+रसोइया/रसोइए | cook | खाना बनाना | preparing meals | ये होटल की रसोई में सफ़ेद टोपी पहनते हैं। | In a hotel kitchen this person wears a white hat. | टोपी इसलिए पहनते हैं कि बाल खाने में न गिरें। | The hat keeps hair out of the food.
+माली | gardener | पौधों की देखभाल करना | looking after plants | ये बगीचे में पानी देते हैं और घास काटते हैं। | This person waters the garden and cuts the grass. | पौधों को रोज़ पानी और धूप चाहिए, तभी फूल आते हैं। | Plants need water and sun every day to make flowers.
+पुलिस | police officer | लोगों की रक्षा करना | protecting people | ये खाकी वर्दी पहनते हैं और चोर पकड़ते हैं। | This person wears a khaki uniform and catches thieves. | मुसीबत में भारत में 112 पर फ़ोन करके इन्हें बुला सकते हो। | In trouble you can call 112 in India and they will come.
+दमकल कर्मी | firefighter | आग बुझाना | putting out fires | ये लाल गाड़ी में लंबी सीढ़ी और पाइप लेकर आते हैं। | This person comes in a red truck with a long ladder and a hose. | आग लगे तो भारत में 101 पर फ़ोन करते हैं। | When there is a fire in India, you call 101.
+मोची | cobbler | जूते ठीक करना | repairing shoes | ये टूटी चप्पल को सुई और मोटे धागे से जोड़ देते हैं। | This person mends a broken sandal with a needle and thick thread. | ठीक कराने से पैसे बचते हैं और कचरा भी कम होता है। | Repairing saves money and makes less waste.
+नाई | barber | बाल काटना | cutting hair | इनकी दुकान में बड़ा शीशा और घूमने वाली कुर्सी होती है। | The shop has a big mirror and a turning chair. | बाल हर महीने लगभग एक सेंटीमीटर बढ़ते हैं, इसलिए बार बार जाना पड़ता है। | Hair grows about one centimetre a month, so you have to go again and again.
+प्लंबर | plumber | पानी के पाइप ठीक करना | fixing water pipes | नल टपकता रहे तो इन्हें बुलाते हैं। | You call this person when a tap keeps dripping. | टपकता नल एक दिन में कई लीटर पानी बहा देता है। | A dripping tap can waste many litres of water in a day.
+अंतरिक्ष यात्री | astronaut | अंतरिक्ष में जाना | travelling to space | ये रॉकेट में बैठते हैं और वहाँ हवा में तैरते हैं। | This person sits in a rocket and floats up there. | राकेश शर्मा भारत के पहले ऐसे व्यक्ति थे, सन 1984 में। | Rakesh Sharma was the first from India, in 1984.
+सैनिक | soldier | देश की सीमा की रक्षा करना | guarding the border of the country | ये बर्फ़ीले पहाड़ों पर भी पहरा देते हैं। | This person stands guard even on icy mountains. | इनकी वजह से हम घर में चैन से सोते हैं। | Because of them we sleep peacefully at home.

@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dr Brain Kids: lessons and questions</title>
+<meta name="description" content="The tree of all lessons and questions that the Dr Brain School app uses in class 1 to 6.">
+<style>
+@font-face { font-family: Anek; src: url(page/anek.woff2) format("woff2"); font-weight: 500 800; font-stretch: 100% 125%; font-display: swap }
+:root { --ink: #12203f; --soft: #47587a; --pen: #2145c8; --good: #0f6b3c; --sky: #cfeaff; --line: #a9c9e6; --paper: #fff }
+* { box-sizing: border-box }
+body { margin: 0; background: var(--sky); color: var(--ink); font: 500 17px/1.5 Anek, "Noto Sans Devanagari", system-ui, sans-serif }
+main, header { max-width: 900px; margin: 0 auto; padding: 0 20px }
+header { padding-top: 44px }
+h1 { margin: 0; font-size: clamp(34px, 7vw, 58px); font-weight: 800; font-stretch: 125%; line-height: 1.02; letter-spacing: -.01em }
+header p { max-width: 56ch; margin: 14px 0 26px; font-size: 19px }
+.tools { display: flex; gap: 12px; flex-wrap: wrap }
+input { flex: 1 1 240px; min-height: 52px; padding: 0 18px; border: 2px solid var(--line); border-radius: 14px; background: var(--paper); color: var(--ink); font: inherit }
+button { min-height: 52px; padding: 0 20px; border: 0; border-radius: 14px; background: var(--pen); color: #fff; font: inherit; font-weight: 700; cursor: pointer }
+:focus-visible { outline: 3px solid var(--pen); outline-offset: 3px }
+main { padding-top: 30px; padding-bottom: 70px }
+details > summary { list-style: none; cursor: pointer }
+summary::-webkit-details-marker { display: none }
+.subject { border-top: 3px solid var(--ink); padding: 18px 0 22px }
+.subject > summary { display: grid; grid-template-columns: 1fr auto; gap: 2px 20px; align-items: baseline }
+.subject > summary b { font-size: 28px; font-weight: 800; line-height: 1.15 }
+.subject > summary span { color: var(--soft) }
+.bar { grid-column: 1 / -1; height: 10px; margin-top: 10px; border-radius: 5px; background: #fff; overflow: hidden }
+.bar i { display: block; height: 100%; background: var(--pen) }
+/* the branches of the tree */
+.branch { margin: 14px 0 0 9px; padding: 0; border-left: 3px solid var(--line) }
+.branch > details { position: relative; padding-left: 26px }
+.branch > details::before { content: ""; position: absolute; left: 0; top: 23px; width: 18px; height: 3px; background: var(--line) }
+.branch > details:last-child::after { content: ""; position: absolute; left: -3px; top: 26px; bottom: 0; width: 3px; background: var(--sky) }
+.topic > summary, .point > summary { display: flex; gap: 12px; align-items: baseline; padding: 11px 0; min-height: 46px }
+.topic > summary b { font-size: 19px; font-weight: 700 }
+.topic > summary span, .point > summary span { color: var(--soft); min-width: 2.1em; font-variant-numeric: tabular-nums }
+.topic > summary small { color: var(--soft); font-size: 16px }
+details[open] > summary b { color: var(--pen) }
+.leaf { margin: 2px 0 18px; padding: 20px 22px; border-radius: 6px 20px 20px 20px; background: var(--paper) }
+.leaf h3 { margin: 22px 0 4px; font-size: 17px; font-weight: 800 }
+.leaf h3:first-child { margin-top: 0 }
+.leaf p { margin: 0; max-width: 68ch }
+.leaf ol { margin: 6px 0 0; padding-left: 1.3em }
+.leaf li { padding: 8px 0 }
+.leaf li div { margin-top: 2px; color: var(--soft) }
+.leaf strong { color: var(--good); font-weight: 800 }
+.hear { min-height: 40px; margin-top: 10px; padding: 0 16px; border-radius: 10px }
+.note { max-width: 66ch; margin-top: 34px; border-top: 3px solid var(--ink); padding-top: 18px }
+.note code { font: inherit; font-weight: 700 }
+[hidden] { display: none !important }
+@media (max-width: 560px) { .subject > summary { grid-template-columns: 1fr } .topic > summary { flex-wrap: wrap; column-gap: 8px } .topic > summary small { flex-basis: 100%; padding-left: 2.6em; margin-top: -6px } .leaf { padding: 16px } .branch > details { padding-left: 20px } .branch > details::before { width: 13px } }
+</style>
+</head>
+<body>
+<header>
+  <h1>Dr Brain Kids</h1>
+  <p id="sum">Every lesson and every question of the app for class 1 to 6.</p>
+  <div class="tools"><input id="find" type="search" placeholder="Find a topic, for example shop or त्योहार" aria-label="Find a topic"><button id="lang">English</button></div>
+</header>
+<main>
+  <div id="tree"></div>
+  <p id="none" hidden>No topic has this word in its name.</p>
+  <section class="note">
+    <p>The app reads the same files as this page. A phone first loads the list <code>data/tree.json</code>, and then one small file for each main point, only for the levels a child has opened. A new topic is in every app as soon as it is here.</p>
+  </section>
+</main>
+<script>
+const NAMES = { speak: "English Speaking", hindi: "Hindi to English", word: "Word Meaning", gk: "General Knowledge" }, POINTS = 16, GOAL = { speak: 150, hindi: 150, gk: 150, word: 9 }
+let hindi = true; const tree = document.getElementById("tree"), store = {}
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e }
+const pick = v => Array.isArray(v) ? v[hindi ? 0 : 1] : v
+const two = n => String(n).padStart(2, "0"), count = n => n.toLocaleString("en-IN")
+const load = id => store[id] ??= Promise.all(Array.from({ length: POINTS }, (_, i) => fetch(`data/${id.replace("-", "/")}/${two(i + 1)}.json`).then(r => { if (!r.ok) throw r.status; return r.json() }))).catch(e => { delete store[id]; throw e })
+
+function leaf(p) {
+  const box = el("div", "leaf"); box.append(el("h3", "", "The lesson"), el("p", "", pick(p.line)))
+  if ("speechSynthesis" in window) { const b = el("button", "hear", "Listen"); b.onclick = () => { speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(pick(p.line)); u.lang = hindi ? "hi-IN" : "en-IN"; speechSynthesis.speak(u) }; box.append(b) }
+  box.append(el("h3", "", "The longer explanation, after two wrong answers"), el("p", "", pick(p.more)), el("h3", "", "The five questions"))
+  const list = el("ol")
+  for (const q of p.q) { const li = el("li", "", pick(q.ask)), d = el("div"); d.append(el("strong", "", pick(q.yes))); if (q.no.length) d.append("  |  " + q.no.map(pick).join("  |  ")); else if (q.tiles) d.append("  |  cards: " + q.tiles.join(", ")); li.append(d); list.append(li) }
+  box.append(list); return box
+}
+const openTopic = (d, id) => d.job ??= fill(d, id).finally(() => { if (!d.dataset.full) d.job = null })
+async function fill(d, id) {
+  d.dataset.full = 1; const box = el("div", "branch"); d.append(box); box.append(el("p", "", "Loading"))
+  try {
+    const all = await load(id); box.replaceChildren()
+    all.forEach((p, i) => { const x = el("details", "point"), s = el("summary"); x.id = `${id}-${two(i + 1)}`; s.append(el("span", "", i + 1), el("b", "", pick(p.line))); x.append(s); x.ontoggle = () => { if (x.open && x.children.length < 2) x.append(leaf(p)) }; box.append(x) })
+  } catch (e) { d.dataset.full = ""; box.remove(); d.open = false; alert("This topic could not be loaded. Check the internet and open it again.") }
+}
+function draw(t) {
+  const open = new Set([...tree.querySelectorAll("details[open]")].map(d => d.id)); tree.replaceChildren(); let topics = 0
+  for (const [key, list] of Object.entries(t.subjects)) {
+    topics += list.length; const d = el("details", "subject"), s = el("summary"), bar = el("div", "bar"), fill = el("i"); d.id = key
+    fill.style.width = Math.min(100, list.length / GOAL[key] * 100) + "%"; bar.append(fill)
+    s.append(el("b", "", NAMES[key] || key), el("span", "", `${list.length} of ${GOAL[key]} topics, ${count(list.length * POINTS * 5)} questions`), bar)
+    const box = el("div", "branch")
+    for (const [id, hi, en] of list) { const x = el("details", "topic"), h = el("summary"); x.id = id; x.dataset.find = `${hi} ${en}`.toLowerCase(); h.append(el("span", "", +id.split("-")[1]), el("b", "", hindi ? hi : en), el("small", "", hindi ? en : hi)); x.append(h); x.ontoggle = () => { if (x.open) openTopic(x, id) }; box.append(x) }
+    d.append(s, box); d.open = open.has(key); tree.append(d); for (const x of box.children) if (open.has(x.id)) x.open = true
+  }
+  document.getElementById("sum").textContent = `Every lesson and every question of the app for class 1 to 6: ${topics} topics, ${count(topics * POINTS)} main points, ${count(topics * POINTS * 5)} questions.`
+}
+function search() {
+  const w = document.getElementById("find").value.trim().toLowerCase(); let any = false
+  for (const s of tree.children) { let n = 0; for (const x of s.querySelectorAll(".topic")) { x.hidden = !!w && !x.dataset.find.includes(w); if (!x.hidden) n++ } s.hidden = !n; any ||= n > 0; if (w) s.open = true }
+  document.getElementById("none").hidden = any
+}
+async function jump() {
+  const id = decodeURIComponent(location.hash.slice(1)), [key, topic, point] = id.split("-"), s = document.getElementById(key); if (!s) return
+  s.open = true; const x = topic && document.getElementById(`${key}-${topic}`); if (!x) return
+  x.open = true; if (point) { await openTopic(x, x.id); const p = document.getElementById(id); if (p) { p.open = true; return p.scrollIntoView({ block: "start" }) } }
+  x.scrollIntoView({ block: "start" })
+}
+fetch("data/tree.json").then(r => r.json()).then(t => {
+  draw(t); jump(); addEventListener("hashchange", jump); document.getElementById("find").oninput = search
+  document.getElementById("lang").onclick = e => { hindi = !hindi; e.target.textContent = hindi ? "English" : "हिंदी"; draw(t); search() }
+}).catch(() => { tree.append(el("p", "", "The list could not be loaded. Check the internet and open the page again.")) })
+</script>
+</body>
+</html>

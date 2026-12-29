@@ -1,0 +1,62 @@
+# 001 | मैं ... हूँ | I am
+> अपने बारे में बताते समय "मैं" के लिए I और "हूँ" के लिए am आता है। हिंदी में हूँ आख़िर में आता है, पर इंग्लिश में am बीच में आता है। | When we talk about ourselves we say I, and hoon becomes am. In Hindi it stands at the end, in English it stands right after I.
+? am: is, are, be
+~ am>is ; am>are ; am >
+मैं खुश हूँ। | I am happy. | मैं उदास हूँ। | I am sad.
+मैं तैयार हूँ। | I am ready. | मैं व्यस्त हूँ। | I am busy.
+मैं थका हुआ हूँ। | I am tired. | मैं बीमार हूँ। | I am sick.
+मैं भूखा हूँ। | I am hungry. | मैं प्यासा हूँ। | I am thirsty.
+मैं एक लड़का हूँ। | I am a boy. | मैं एक लड़की हूँ। | I am a girl.
+मैं एक छात्र हूँ। | I am a student. | मैं एक खिलाड़ी हूँ। | I am a player.
+मैं घर पर हूँ। | I am at home. | मैं स्कूल में हूँ। | I am at school.
+मैं लंबा हूँ। | I am tall. | मैं छोटा हूँ। | I am short.
+मैं बहादुर हूँ। | I am brave. | मैं ताकतवर हूँ। | I am strong.
+मैं दस साल का हूँ। | I am ten years old. | मैं नौ साल का हूँ। | I am nine years old.
+मैं तुम्हारा दोस्त हूँ। | I am your friend. | मैं तुम्हारा भाई हूँ। | I am your brother.
+मैं बगीचे में हूँ। | I am in the garden. | मैं कमरे में हूँ। | I am in the room.
+मैं बहुत खुश हूँ। | I am very happy. | मैं बहुत थका हुआ हूँ। | I am very tired.
+मैं यहाँ हूँ। | I am here. | मैं अंदर हूँ। | I am inside.
+मैं ठीक हूँ। | I am fine. | मैं सुरक्षित हूँ। | I am safe.
+मैं देर से हूँ। | I am late. | मैं अकेला हूँ। | I am alone.
+
+# 002 | वह ... है | He is and she is
+> लड़के के लिए he और लड़की के लिए she आता है। दोनों के साथ "है" के लिए is लगता है। | For a boy we say he, for a girl we say she. Both of them go with is.
+? is: am, are, be
+~ is>am ; is>are ; is >
+वह मेरा भाई है। | He is my brother. | वह मेरा दोस्त है। | He is my friend.
+वह मेरी बहन है। | She is my sister. | वह मेरी टीचर है। | She is my teacher.
+वह एक डॉक्टर है। (लड़का) | He is a doctor. | वह एक किसान है। (लड़का) | He is a farmer.
+वह लंबी है। | She is tall. | वह तेज़ है। (लड़की) | She is fast.
+वह थका हुआ है। | He is tired. | वह भूखा है। | He is hungry.
+वह बहुत दयालु है। (लड़की) | She is very kind. | वह बहुत बहादुर है। (लड़की) | She is very brave.
+वह बाहर है। (लड़का) | He is outside. | वह ऊपर है। (लड़का) | He is upstairs.
+वह रसोई में है। (लड़की) | She is in the kitchen. | वह छत पर है। (लड़की) | She is on the roof.
+वह मज़ेदार है। (लड़का) | He is funny. | वह चुप है। (लड़का) | He is quiet.
+वह गुस्से में है। (लड़की) | She is angry. | वह डरी हुई है। | She is scared.
+वह मेरे चाचा हैं। | He is my uncle. | वह मेरे दादा हैं। | He is my grandfather.
+वह मेरी दादी हैं। | She is my grandmother. | वह मेरी चाची हैं। | She is my aunt.
+वह एक अच्छा लड़का है। | He is a good boy. | वह एक नया छात्र है। | He is a new student.
+वह एक होशियार लड़की है। | She is a clever girl. | वह एक छोटी लड़की है। | She is a small girl.
+वह आज बीमार है। (लड़का) | He is sick today. | वह आज खुश है। (लड़का) | He is happy today.
+वह स्कूल में है। (लड़की) | She is at school. | वह घर पर है। (लड़की) | She is at home.
+
+# 003 | यह और वह चीज़ | This and that
+> पास की चीज़ के लिए this और दूर की चीज़ के लिए that बोलते हैं। "है" के लिए is आता है। एक चीज़ के पहले a लगाना मत भूलो। | We say this for a thing near us and that for a thing far away. Hai becomes is. Do not forget a before one thing.
+? This/That: These, Those, They
+~ is>are ; is>am ; is >
+यह एक किताब है। | This is a book. | यह एक कॉपी है। | This is a notebook.
+वह एक पेड़ है। | That is a tree. | वह एक पहाड़ है। | That is a mountain.
+यह मेरा बैग है। | This is my bag. | यह मेरी बोतल है। | This is my bottle.
+वह हमारा घर है। | That is our house. | वह हमारा स्कूल है। | That is our school.
+यह एक लाल गेंद है। | This is a red ball. | यह एक नीली कार है। | This is a blue car.
+वह एक पक्षी है। | That is a bird. | वह एक गाय है। | That is a cow.
+यह बहुत आसान है। | This is very easy. | यह बहुत अच्छा है। | This is very good.
+वह बहुत दूर है। | That is very far. | वह बहुत ऊँचा है। | That is very high.
+यह मेरी कुर्सी है। | This is my chair. | यह मेरी पेंसिल है। | This is my pencil.
+वह तुम्हारी साइकिल है। | That is your bicycle. | वह तुम्हारी टोपी है। | That is your cap.
+यह एक सेब है। | This is an apple. | यह एक अंडा है। | This is an egg.
+वह एक हवाई जहाज़ है। | That is an aeroplane. | वह एक हाथी है। | That is an elephant.
+यह गर्म है। | This is hot. | यह ठंडा है। | This is cold.
+वह एक नई दुकान है। | That is a new shop. | वह एक पुराना पुल है। | That is an old bridge.
+यह पापा का फ़ोन है। | This is Papa's phone. | यह मम्मी का पर्स है। | This is Mummy's purse.
+वह सही है। | That is right. | वह गलत है। | That is wrong.
