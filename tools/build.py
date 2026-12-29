@@ -117,7 +117,7 @@ def speak(all):
                 if y not in far and y != e and len(far) < 3: far.append(y)
             g = gloss(e); gap = re.sub(rf"(?<!\w){re.escape(word)}(?!\w)", "____", e, count=1)
             pts.append({"learn": talk({"do": [f"जब {w}, तब बोलो", f"When {v}, say"]}, {"big": e}, {"mean": h}, HEAD, {"say": e}),
-                "more": long({"do": ["आराम से समझते हैं", "Let us take it slowly"]}, {"big": e}, {"mean": h}, *[{"text": [f"{k} यानी {m}", f"{k} means {m}"]} for k, m in g], {"text": [th, te]}, {"text": [f"अब सोचो, {w}। तुम मुस्कुराकर बोलते हो", f"Now imagine {v}. You smile and say"]}, {"big": e}), "q": [
+                "more": long({"do": ["आराम से समझते हैं", "Let us take it slowly"]}, {"big": e}, {"mean": h}, *[{"text": [f"{k} यानी {m}", f"{k} means {m}"]} for k, m in g], {"text": [th, te]}, {"say": [f"अब सोचो, {w}। तुम मुस्कुराकर बोलते हो", f"Now imagine {v}. You smile and say"]}, {"big": e}), "q": [
                 q(["इसे इंग्लिश में बोलो", "Say this in English"], h, e, others(rows, i, lambda y: y[0], r, [y[0] for y in near])),
                 q(["इसका मतलब चुनो", "Choose the meaning"], e, h, others(rows, i, lambda y: y[1], r, [y[1] for y in near])),
                 q(["सोचो, तब तुम क्या कहोगे?", "Imagine this. What do you say?"], [f"{w}।", f"{cap(v)}."], e, far),
@@ -172,7 +172,7 @@ def word(all):
             e, h, s, sh, rh, re_, th, te = x; r = dice("word", t["n"], i); m = re.search(rf"(?<!\w){re.escape(e)}(?!\w)", s, re.I)
             if not m: fault(at, "the word does not stand in its example"); continue
             gap = s[:m.start()] + "____" + s[m.end():]
-            pts.append({"learn": talk({"do": ["आज का शब्द", "The word of today"]}, {"big": e}, {"mean": h}, HEAD, {"text": s}, {"text": sh}),
+            pts.append({"learn": talk({"do": ["आज का शब्द", "The word of today"]}, {"big": e}, {"mean": h}, HEAD, {"text": s}, {"mean": sh}),
                 "more": long({"do": ["ऐसे याद रखो", "Remember it like this"]}, {"big": e}, {"mean": h}, {"text": [th, te]}, {"text": [rh, re_]}, {"big": s}, {"mean": sh}), "q": [
                 q(["इसका मतलब चुनो", "Choose the meaning"], e, h, others(rows, i, lambda y: y[1], r, [y[1] for y in near])),
                 q(["इंग्लिश का शब्द चुनो", "Choose the English word"], h, e, others(rows, i, lambda y: y[0], r, [y[0] for y in near])),
@@ -247,7 +247,8 @@ def parts(at, l, question):
                 if latin(y) > SET["english"] or native(y) > SET["hindi"]: long_ones[SET["n"]] = long_ones.get(SET["n"], 0) + 1; (SET["state"] == "sample" and fault(at, f"too long for class {SET['n']}: {y}"))
     if not kinds or kinds[0] != "do": fault(at, "the heading has to come first")
     if question and kinds.count("big") != 1: fault(at, "a question has one big part")
-    if any(k == "mean" and kinds[n - 1] != "big" for n, k in enumerate(kinds)): fault(at, "the meaning has to stand below the big part")
+    # in a lesson an example (text) may have its meaning too; in a question only the big part has one
+    if any(k == "mean" and kinds[n - 1] not in (("big",) if question else ("big", "text")) for n, k in enumerate(kinds)): fault(at, "the meaning has to stand right below what it explains")
 def check(id, pts):
     if SET["state"] == "sample": low, top = RULES["sample"]["points"]; ok = low <= len(pts) <= top or len(pts) == POINTS
     else: ok = len(pts) == POINTS
