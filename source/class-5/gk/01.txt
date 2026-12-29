@@ -1,0 +1,20 @@
+# 001 | किसने क्या बनाया | Who invented what
+> {k} का आविष्कार {a} ने किया था। | The {k} was invented by {a}.
+? {k} का आविष्कार किसने किया था? | Who invented the {k}?
+? {a} ने किस चीज़ का आविष्कार किया था? | What did {a} invent?
+? इसका आविष्कार किसने किया था? | Who invented it?
+= answers | थॉमस एडिसन/Thomas Edison ; आइज़ैक न्यूटन/Isaac Newton ; मैरी क्यूरी/Marie Curie
+= things | बल्ब/light bulb ; साइकिल/bicycle ; कैमरा/camera
+टेलीफ़ोन | telephone | अलेक्ज़ेंडर ग्राहम बेल | Alexander Graham Bell | इससे हम दूर बैठे इंसान की आवाज़ सुनते हैं। | With it we hear the voice of someone far away. | बेल उन बच्चों को पढ़ाते थे जो सुन नहीं सकते थे, इसलिए वे आवाज़ के बारे में बहुत सोचते थे। | Bell taught children who could not hear, so he thought a lot about sound.
+हवाई जहाज़ | aeroplane | राइट ब्रदर्स | the Wright brothers | यह लोगों को लेकर बादलों के ऊपर उड़ता है। | It carries people above the clouds. | 1903 में उनकी पहली उड़ान सिर्फ़ बारह सेकंड की थी। | Their first flight in 1903 lasted only twelve seconds.
+टेलीविज़न | television | जॉन लोगी बेयर्ड | John Logie Baird | इस पर हम घर बैठे मैच और कार्टून देखते हैं। | On it we watch matches and cartoons at home. | उन्होंने 1926 में लोगों को पहली बार इस पर चलती तस्वीरें दिखाईं। | In 1926 he showed people moving pictures on it for the first time.
+# 002 | शरीर के अंग और उनका काम | Parts of the body and their work
+> {o} का काम है, {a}। | The job of the {k} is {a}.
+? {o} का काम क्या है? | What is the job of the {k}?
+? {a}, यह किसका काम है? | Whose job is it {a}?
+? शरीर के इस अंग का काम क्या है? | What is the job of this part of the body?
+= answers | खाने को पचाना/to digest food ; सोचने में मदद करना/to help us think ; शरीर को सीधा रखना/to keep the body straight
+= things | पेट/stomach ; दिमाग़/brain ; हड्डियाँ/bones
+दिल | heart | ख़ून को पूरे शरीर में भेजना | to pump blood through the body | यह छाती में दिन और रात धड़कता है। | It beats in your chest day and night. | यह एक दिन में लगभग एक लाख बार धड़कता है। | It beats about a hundred thousand times a day.
+फेफड़े/फेफड़ों | lungs | हवा से ऑक्सीजन लेना | to take oxygen from the air | ये दो होते हैं और साँस लेने पर फूलते हैं। | There are two of them and they swell when you breathe in. | दौड़ने के बाद ये तेज़ काम करते हैं, इसलिए हम हाँफते हैं। | After running they work faster, that is why we pant.
+गुर्दे/गुर्दों | kidneys | ख़ून को साफ़ करना | to clean the blood | ये दो होते हैं और राजमा के दाने जैसे दिखते हैं। | There are two of them and they look like beans. | राजमा को इंग्लिश में kidney beans कहते हैं, इसी आकार की वजह से। | Kidney beans got their name from this shape.

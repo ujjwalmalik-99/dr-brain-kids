@@ -1,0 +1,13 @@
+{
+  "complete": {"topics": {"speak": 150, "hindi": 150, "gk": 150, "word": 9}, "points": 16, "questions": 5},
+  "sample": {"points": [2, 3]},
+  "pause": {"after the heading": 700, "after the question": 600, "after a line": 500, "inside a long explanation": 450, "smallest": 200, "longest": 2000},
+  "classes": {
+    "1": {"set": 6, "english words": 4,  "hindi words": 8,  "answers": 3},
+    "2": {"set": 6, "english words": 5,  "hindi words": 10, "answers": 3},
+    "3": {"set": 6, "english words": 7,  "hindi words": 12, "answers": 4},
+    "4": {"set": 6, "english words": 9,  "hindi words": 14, "answers": 4},
+    "5": {"set": 5, "english words": 12, "hindi words": 16, "answers": 4},
+    "6": {"set": 6, "english words": 14, "hindi words": 20, "answers": 4}
+  }
+}

@@ -46,6 +46,13 @@ details[open] > summary b { color: var(--pen) }
 .leaf li div { margin-top: 2px; color: var(--soft) }
 .leaf strong { color: var(--good); font-weight: 800 }
 .hear { min-height: 40px; margin-top: 10px; padding: 0 16px; border-radius: 10px }
+.sets { display: flex; gap: 10px; flex-wrap: wrap; margin: 0 0 18px }
+.sets button { background: var(--paper); color: var(--ink); border: 2px solid var(--line) }
+.sets button[aria-pressed=true] { background: var(--ink); color: #fff; border-color: var(--ink) }
+/* the parts of a text, as the app shows them, and between them how long the voice waits */
+.part { max-width: 68ch } .part.do { color: var(--pen); font-weight: 700 } .part.big { color: var(--ink); font-size: 22px; font-weight: 750; line-height: 1.35 } .part.mean { color: var(--soft) } .part.say { color: var(--soft); font-style: normal; opacity: .75 }
+.wait { color: var(--soft); font-size: 13px; line-height: 1.5; font-variant-numeric: tabular-nums }
+.leaf li + li { border-top: 2px solid var(--sky) }
 .note { max-width: 66ch; margin-top: 34px; border-top: 3px solid var(--ink); padding-top: 18px }
 .note code { font: inherit; font-weight: 700 }
 [hidden] { display: none !important }
@@ -56,37 +63,58 @@ details[open] > summary b { color: var(--pen) }
 <header>
   <h1>Dr Brain Kids</h1>
   <p id="sum">Every lesson and every question of the app for class 1 to 6.</p>
+  <div class="sets" id="sets" role="group" aria-label="Question set"></div>
   <div class="tools"><input id="find" type="search" placeholder="Find a topic, for example shop or त्योहार" aria-label="Find a topic"><button id="lang">English</button></div>
 </header>
 <main>
   <div id="tree"></div>
   <p id="none" hidden>No topic has this word in its name.</p>
   <section class="note">
-    <p>The app reads the same files as this page. A phone first loads the list <code>data/tree.json</code>, and then one small file for each main point, only for the levels a child has opened. A new topic is in every app as soon as it is here.</p>
+    <p>The app reads the same files as this page. A phone first asks <code>sets/index.json</code> which set belongs to the class of the child, then loads the list of that set, and then one small file for each main point, only for the levels a child has opened. A new topic is in every app as soon as it is here.</p>
   </section>
 </main>
 <script>
-const NAMES = { speak: "English Speaking", hindi: "Hindi to English", word: "Word Meaning", gk: "General Knowledge" }, POINTS = 16, GOAL = { speak: 150, hindi: 150, gk: 150, word: 9 }
-let hindi = true; const tree = document.getElementById("tree"), store = {}
+const NAMES = { speak: "English Speaking", hindi: "Hindi to English", word: "Word Meaning", gk: "General Knowledge" }, GOAL = { speak: 150, hindi: 150, gk: 150, word: 9 }
+let hindi = true, now = 6, index; const tree = document.getElementById("tree"), store = {}
 const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e }
 const pick = v => Array.isArray(v) ? v[hindi ? 0 : 1] : v
 const two = n => String(n).padStart(2, "0"), count = n => n.toLocaleString("en-IN")
-const load = id => store[id] ??= Promise.all(Array.from({ length: POINTS }, (_, i) => fetch(`data/${id.replace("-", "/")}/${two(i + 1)}.json`).then(r => { if (!r.ok) throw r.status; return r.json() }))).catch(e => { delete store[id]; throw e })
+const file = (id, n) => `sets/class-${now}/${id.replace(/\d*-/, "/")}/${two(n)}.json`
+const load = (id, points) => store[id] ??= Promise.all(Array.from({ length: points }, (_, i) => fetch(file(id, i + 1)).then(r => { if (!r.ok) throw r.status; return r.json() }))).catch(e => { delete store[id]; throw e })
+const first = l => pick(Object.values(l.find(p => p.big)).at(0))
 
+/** The parts of a text in the order in which they are shown and spoken. */
+function parts(l) {
+  const box = el("div")
+  for (const p of l) if (typeof p == "number") box.append(el("div", "wait", `silent for ${p / 1000} s`)); else { const [k, v] = Object.entries(p)[0]; box.append(el("div", "part " + k, k == "say" ? `only spoken: ${pick(v)}` : pick(v))) }
+  return box
+}
+let turn = 0
+/** Speaks with the same pauses as the app. */
+async function hear(l) {
+  const mine = ++turn; speechSynthesis.cancel()
+  for (const p of l) {
+    if (mine != turn) return
+    if (typeof p == "number") { await new Promise(r => setTimeout(r, p)); continue }
+    const t = pick(Object.values(p)[0]), bits = t.split(/_{2,}/)
+    for (const [n, x] of bits.entries()) { if (n) await say("dash", false); if (/[\p{L}\p{N}]/u.test(x)) await say(x, /[\u0900-\u097f]/.test(x)); if (mine != turn) return }
+  }
+}
+const say = (t, hi) => new Promise(done => { const u = new SpeechSynthesisUtterance(t); u.lang = hi ? "hi-IN" : "en-IN"; u.onend = u.onerror = done; speechSynthesis.speak(u) })
+function listen(l) { const b = el("button", "hear", "Listen"); b.onclick = () => hear(l); return b }
 function leaf(p) {
-  const box = el("div", "leaf"); box.append(el("h3", "", "The lesson"), el("p", "", pick(p.line)))
-  if ("speechSynthesis" in window) { const b = el("button", "hear", "Listen"); b.onclick = () => { speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(pick(p.line)); u.lang = hindi ? "hi-IN" : "en-IN"; speechSynthesis.speak(u) }; box.append(b) }
-  box.append(el("h3", "", "The longer explanation, after two wrong answers"), el("p", "", pick(p.more)), el("h3", "", "The five questions"))
-  const list = el("ol")
-  for (const q of p.q) { const li = el("li", "", pick(q.ask)), d = el("div"); d.append(el("strong", "", pick(q.yes))); if (q.no.length) d.append("  |  " + q.no.map(pick).join("  |  ")); else if (q.tiles) d.append("  |  cards: " + q.tiles.join(", ")); li.append(d); list.append(li) }
+  const box = el("div", "leaf"), can = "speechSynthesis" in window; box.append(el("h3", "", "The lesson"), parts(p.learn)); if (can) box.append(listen(p.learn))
+  box.append(el("h3", "", "The longer explanation, after two wrong answers"), parts(p.more)); if (can) box.append(listen(p.more))
+  box.append(el("h3", "", `The ${p.q.length} questions`)); const list = el("ol")
+  for (const q of p.q) { const li = el("li"), d = el("div"); li.append(parts(q.ask)); d.append(el("strong", "", pick(q.yes))); if (q.no.length) d.append("  |  " + q.no.map(pick).join("  |  ")); else if (q.tiles) d.append("  |  cards: " + q.tiles.join(", ")); li.append(d); if (can) li.append(listen(q.ask)); list.append(li) }
   box.append(list); return box
 }
 const openTopic = (d, id) => d.job ??= fill(d, id).finally(() => { if (!d.dataset.full) d.job = null })
 async function fill(d, id) {
   d.dataset.full = 1; const box = el("div", "branch"); d.append(box); box.append(el("p", "", "Loading"))
   try {
-    const all = await load(id); box.replaceChildren()
-    all.forEach((p, i) => { const x = el("details", "point"), s = el("summary"); x.id = `${id}-${two(i + 1)}`; s.append(el("span", "", i + 1), el("b", "", pick(p.line))); x.append(s); x.ontoggle = () => { if (x.open && x.children.length < 2) x.append(leaf(p)) }; box.append(x) })
+    const all = await load(id, +d.dataset.points); box.replaceChildren()
+    all.forEach((p, i) => { const x = el("details", "point"), s = el("summary"); x.id = `${id}-${two(i + 1)}`; s.append(el("span", "", i + 1), el("b", "", first(p.learn))); x.append(s); x.ontoggle = () => { if (x.open && x.children.length < 2) x.append(leaf(p)) }; box.append(x) })
   } catch (e) { d.dataset.full = ""; box.remove(); d.open = false; alert("This topic could not be loaded. Check the internet and open it again.") }
 }
 function draw(t) {
@@ -94,12 +122,14 @@ function draw(t) {
   for (const [key, list] of Object.entries(t.subjects)) {
     topics += list.length; const d = el("details", "subject"), s = el("summary"), bar = el("div", "bar"), fill = el("i"); d.id = key
     fill.style.width = Math.min(100, list.length / GOAL[key] * 100) + "%"; bar.append(fill)
-    s.append(el("b", "", NAMES[key] || key), el("span", "", `${list.length} of ${GOAL[key]} topics, ${count(list.length * POINTS * 5)} questions`), bar)
+    s.append(el("b", "", NAMES[key] || key), el("span", "", `${list.length} of ${GOAL[key]} topics, ${count(list.reduce((n, x) => n + x[4], 0))} main points`), bar)
     const box = el("div", "branch")
-    for (const [id, hi, en] of list) { const x = el("details", "topic"), h = el("summary"); x.id = id; x.dataset.find = `${hi} ${en}`.toLowerCase(); h.append(el("span", "", +id.split("-")[1]), el("b", "", hindi ? hi : en), el("small", "", hindi ? en : hi)); x.append(h); x.ontoggle = () => { if (x.open) openTopic(x, id) }; box.append(x) }
+    for (const [id, hi, en, , points] of list) { const x = el("details", "topic"), h = el("summary"); x.id = id; x.dataset.points = points; x.dataset.find = `${hi} ${en}`.toLowerCase(); h.append(el("span", "", +id.split("-")[1]), el("b", "", hindi ? hi : en), el("small", "", hindi ? en : hi)); x.append(h); x.ontoggle = () => { if (x.open) openTopic(x, id) }; box.append(x) }
     d.append(s, box); d.open = open.has(key); tree.append(d); for (const x of box.children) if (open.has(x.id)) x.open = true
   }
-  document.getElementById("sum").textContent = `Every lesson and every question of the app for class 1 to 6: ${topics} topics, ${count(topics * POINTS)} main points, ${count(topics * POINTS * 5)} questions.`
+  const i = index.sets[now], who = Object.entries(index.classes).filter(([, v]) => v == now).map(([k]) => k)
+  document.getElementById("sum").textContent = `The set of class ${now}${i.state == "sample" ? ", still a small sample" : i.state == "growing" ? ", still growing" : ""}: ${count(i.topics)} topics, ${count(i.points)} main points, ${count(i.questions)} questions. Used by class ${who.join(", ") || "nobody yet"}.`
+  document.getElementById("sets").replaceChildren(...Object.keys(index.sets).map(n => { const b = el("button", "", `Set of class ${n}`); b.setAttribute("aria-pressed", n == now); b.onclick = () => choose(n); return b }))
 }
 function search() {
   const w = document.getElementById("find").value.trim().toLowerCase(); let any = false
@@ -107,14 +137,17 @@ function search() {
   document.getElementById("none").hidden = any
 }
 async function jump() {
-  const id = decodeURIComponent(location.hash.slice(1)), [key, topic, point] = id.split("-"), s = document.getElementById(key); if (!s) return
-  s.open = true; const x = topic && document.getElementById(`${key}-${topic}`); if (!x) return
+  const id = decodeURIComponent(location.hash.slice(1)), [head, topic, point] = id.split("-"), key = head.replace(/\d+$/, ""), set = head.slice(key.length) || 6; if (!NAMES[key]) return
+  if (set != now) await choose(set); const s = document.getElementById(key); if (!s) return
+  s.open = true; const x = topic && document.getElementById(`${head}-${topic}`); if (!x) return
   x.open = true; if (point) { await openTopic(x, x.id); const p = document.getElementById(id); if (p) { p.open = true; return p.scrollIntoView({ block: "start" }) } }
   x.scrollIntoView({ block: "start" })
 }
-fetch("data/tree.json").then(r => r.json()).then(t => {
-  draw(t); jump(); addEventListener("hashchange", jump); document.getElementById("find").oninput = search
-  document.getElementById("lang").onclick = e => { hindi = !hindi; e.target.textContent = hindi ? "English" : "हिंदी"; draw(t); search() }
+let shown
+async function choose(n) { const r = await fetch(`sets/class-${n}/tree.json`); if (!r.ok) throw r.status; now = +n; shown = await r.json(); draw(shown); search() }
+fetch("sets/index.json").then(r => r.json()).then(async i => {
+  index = i; await choose(Math.max(...Object.keys(i.sets))); jump(); addEventListener("hashchange", jump); document.getElementById("find").oninput = search
+  document.getElementById("lang").onclick = e => { hindi = !hindi; e.target.textContent = hindi ? "English" : "हिंदी"; draw(shown); search() }
 }).catch(() => { tree.append(el("p", "", "The list could not be loaded. Check the internet and open the page again.")) })
 </script>
 </body>
